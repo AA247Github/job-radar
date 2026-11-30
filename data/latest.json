@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:31:06Z",
+ "generated_at": "2026-11-30T17:22:14Z",
  "counts": {
   "matches": 44,
   "new": 0,
@@ -10,7 +10,7 @@
   {
    "ats": "greenhouse",
    "token": "swordhealth",
-   "open_jobs": 18
+   "open_jobs": 19
   },
   {
    "ats": "greenhouse",
@@ -20,12 +20,12 @@
   {
    "ats": "greenhouse",
    "token": "monzo",
-   "open_jobs": 55
+   "open_jobs": 59
   },
   {
    "ats": "greenhouse",
    "token": "wise",
-   "open_jobs": 18
+   "open_jobs": 19
   },
   {
    "ats": "greenhouse",
@@ -35,22 +35,22 @@
   {
    "ats": "greenhouse",
    "token": "tide",
-   "open_jobs": 94
+   "open_jobs": 90
   },
   {
    "ats": "greenhouse",
    "token": "gocardless",
-   "open_jobs": 23
+   "open_jobs": 22
   },
   {
    "ats": "greenhouse",
    "token": "form3",
-   "open_jobs": 4
+   "open_jobs": 5
   },
   {
    "ats": "greenhouse",
    "token": "isomorphiclabs",
-   "open_jobs": 38
+   "open_jobs": 39
   },
   {
    "ats": "greenhouse",
@@ -95,7 +95,7 @@
   {
    "ats": "ashby",
    "token": "oviva",
-   "open_jobs": 31
+   "open_jobs": 30
   },
   {
    "ats": "ashby",
@@ -110,22 +110,22 @@
   {
    "ats": "ashby",
    "token": "faculty",
-   "open_jobs": 92
+   "open_jobs": 91
   },
   {
    "ats": "ashby",
    "token": "tem",
-   "open_jobs": 21
+   "open_jobs": 20
   },
   {
    "ats": "lever",
    "token": "palantir",
-   "open_jobs": 305
+   "open_jobs": 298
   },
   {
    "ats": "lever",
    "token": "veeva",
-   "open_jobs": 865
+   "open_jobs": 863
   },
   {
    "ats": "lever",
@@ -135,7 +135,7 @@
   {
    "ats": "lever_eu",
    "token": "numan",
-   "open_jobs": 9
+   "open_jobs": 7
   },
   {
    "ats": "lever_eu",
@@ -171,8 +171,8 @@
   {
    "ats": "greenhouse",
    "token": "deliveroo",
-   "open_jobs": 198,
-   "matching": 1
+   "open_jobs": 201,
+   "matching": 3
   },
   {
    "ats": "ashby",
@@ -189,25 +189,25 @@
   {
    "ats": "ashby",
    "token": "elevenlabs",
-   "open_jobs": 109,
-   "matching": 3
+   "open_jobs": 105,
+   "matching": 2
   },
   {
    "ats": "ashby",
    "token": "trainline",
-   "open_jobs": 38,
+   "open_jobs": 40,
    "matching": 4
   },
   {
    "ats": "greenhouse",
    "token": "ohme",
-   "open_jobs": 21,
+   "open_jobs": 20,
    "matching": 2
   },
   {
    "ats": "ashby",
    "token": "teya",
-   "open_jobs": 109,
+   "open_jobs": 110,
    "matching": 2
   }
  ],
@@ -508,6 +508,22 @@
    "first_seen": "2026-10-09"
   },
   {
+   "ats": "greenhouse",
+   "token": "deliveroo",
+   "id": "8242432",
+   "company": "Deliveroo ",
+   "role": "Senior Data Scientist (Economist) ",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8242432",
+   "posted": "2026-09-30",
+   "updated": "2026-11-30",
+   "description": "Our Global Structure\n\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.\nThe Data &amp; Science Org\n\nAt Deliveroo we have an outstanding data science organisation, with a mission to enable the highest quality human and machine decision-making. We work throughout the company - in product, business and platform teams - using analysis, experimentation, causal inference and machine learning techniques. We are uniquely placed to use data to help make better decisions and improve data literacy across Deliveroo.\n\nData Scientists at Deliveroo report into our data science management team, and we have a highly active data science community, with guest lecturers, study groups, mentorship programmes, a robust technical review process, and plenty of opportunities to learn new things. Data Scientists can equally progress as technical leads (individual contributors) and as people managers.\n\nOur data scientists come from all kinds of backgrounds but have excellence in common. Many are formally trained in data science, many are not. We celebrate difference and have a dedicated data science diversity committee.\n\nAs an Economist at Deliveroo you will help scale our business and improve the experience for restaurants, riders, and eaters. Using experimental or observational data, you will get to help answer questions like:\n\n- \nWhich markets/cities should we enter next?\n\n- \nHow can we incentivise good rider behaviour?\n\n- \nWhat is the business impact of exclusive deals we have with restaurants?\n\n- \nCan the Delivery food market sustain multiple players?\n\n- \nWhat are the trade-offs we face when choosing between growth and profitability? How should we decide between them?\n\n- \nWhat is the optimum selection and variety of restaurants?\n\n- \nWhat impact do online reviews have?\n\n- \nHow will a change in the user interface affect customer choice behaviour?\n\nThe work you will do will have a direct, measurable impact on the bottom line of the company.\n\nRequirements:\n\n- \nMasters Degree or PhD in Economics or Econometrics (preferred)\n\n- \nAlways curious and willing to learn new skills\n\n- \nA problem solver with a deep analytical mindset\n\n- \nAbility to think creatively and insightfully about business-relevant economic problems\n\n- \nA critical thinker with very strong attention to detail\n\n- \nProficiency with analytical tools like R/Python and familiarity with SQL\n\n- \nIdeally industry experience since the completion of your academic career\n\n- \nExcellent people skills — you’ll be meeting with stakeholders to translate business needs into economic problems\n\nAt Deliveroo these are just some of the tough problems we are solving - and there is no challenge that cannot be yours. The scope for growth and personal impact is enormous.\n\nWhy Deliveroo\nOur mission is to transform the way you shop and eat, bringing the neighbourhood to your door by connecting consumers, restaurants, shops and riders. We are transforming the way the world eats and shops by making access to food and products more convenient and enjoyable. We give people the opportunity to buy what they want, as they want it, when and where they want it.\n\nWe are a technology-driven company at the forefront of the most rapidly expanding industry in the world. We are still a small team, making a very large impact, looking to answer some of the most interesting questions out there. We move fast, value autonomy and ownership, and we are always looking for new ideas.\n\nWorkplace &amp; Benefits\nAt Deliveroo we know that people are the heart of the business and we prioritise their welfare. Benefits differ by country, but we offer many benefits in areas including healthcare, well-being, parental leave, pensions, and generous annual leave allowances, including time off to support a charitable cause of your choice. Benefits are country-specific, please ask your recruiter for more information.\nDiversity, Equity and Inclusion\n\nAt Deliveroo, we know that a great workplace reflects the world around us and that true diversity and inclusion make us stronger, more creative, and better at what we do. We’re committed to fostering an environment where everyone can do their best work and feel they belong.\n\nWe believe in equality of opportunity and welcome candidates from all backgrounds regardless of age, gender, ethnicity, disability, sexual orientation, gender identity, socio-economic background, religion, or belief.\n\nIf you have a disability or long-term health condition and need support to apply for one of our roles, or require any reasonable adjustments during the recruitment process, you’ll have the opportunity to let us know once you’ve submitted your application. We’ll share details on how to request support so we can ensure you have a fair and equitable experience.\n\nIf you’re excited about making a real impact in a fast-moving marketplace and growing your career alongside ambitious, supportive teams, we’d love to hear from you!\n\nPrivacy\n\nDeliveroo will process your personal information in accordance with our&nbsp;Candidate Privacy Policy.\n\nBeware of recruitment scams: DASH Brands will never ask you to pay money or share sensitive financial information during hiring — learn more about DASH Brands' legitimate recruiting process at careersatdoordash.com/recruitment-scam-awareness.",
+   "salary_text": null,
+   "key": "greenhouse:deliveroo:8242432",
+   "is_new": false,
+   "first_seen": "2026-10-09"
+  },
+  {
    "ats": "ashby",
    "token": "trainline",
    "id": "874365d1-fc59-4e29-a92f-cbc98dc06b63",
@@ -520,6 +536,22 @@
    "description": "About us\n\nAt Trainline, our purpose is to empower greener travel choices, connecting people and places. https://www.thetrainline.com/terms/sustainability-faqs Trainline enables millions of travellers to find and book the best value tickets across carriers, fares, and journey options through our highly rated mobile app, website, and B2B partner channels. \n\nGreat journeys start with Trainline 🚄 \n\nWe’re Europe’s leading independent rail platform, helping millions of travellers find and book the best-value rail and coach journeys across our app, website and partner channels.\n\nOur job is to make the green travel choice the best choice. By building a better train travel experience, we help more people choose rail - creating a positive impact for customers, our business and the planet.\n\nWe’re a team of more than 1,000 Trainliners from over 50 nationalities, working across London, Paris, Barcelona, Milan, Edinburgh and Madrid. Now is a brilliant time to join us and help shape the future of travel.\n\nIntroducing the Trainline Partner Solutions Data Analytics Team 👋\nData Analytics is central to how we build better products, support our partners and grow our business. Our Data Analysts are embedded across cross-functional teams spanning product, commercial and industry initiatives, working closely with Product Managers, Software Engineers, Commercial teams, Embedded Data Scientists and the wider Data organisation to enable confident, evidence-based decision making. As a Data Analyst within Enterprise Solutions, our B2B arm, you will help shape the future of rail through business travellers and wider retail innovation, supporting partners across the industry with data-driven insight that improves how rail travel is sold, delivered and experienced.\n\nYou will work closely with Embedded Data Scientists, Product Managers and commercial colleagues to structure analytical approaches, interpret findings and translate complex data into insight that informs product strategy and partner-facing solutions. This role sits within a growing Data organisation that includes Data Science, Machine Learning, Data Engineering, Business Intelligence and Data Product Management, offering the opportunity to contribute to decisions that shape the next generation of rail retail and enterprise capability.\n\n\n\nIn this role as the Data Analyst, you will... 🚄\n\n - Analyse partner and customer behaviour to inform the development of enterprise and retail solutions.\n\n - Translate complex analysis into clear, compelling insights and practical recommendations for technical and non-technical audiences.\n\n - Produce high-quality analytical deliverables, dashboards, reports and presentations that help senior stakeholders and external partners make informed decisions.\n\n - Work closely with Data Scientists to structure analytical approaches, interpret findings and draw meaningful conclusions from large and complex datasets.\n\n - Collaborate across Data, Product and Design to ensure insight is embedded into decision making from early exploration through to delivery.\n\n - Help define how we measure success across TPS products and partner solutions.\n\n - Contribute to a growing Data organisation that includes Data Science, Machine Learning, Data Engineering, Business Intelligence and Data Product Management.\n\n - Support the development of innovative retail and enterprise solutions that help shape the future of rail.\n\n\n\nWe'd love to hear from you if you have... 🔎\n\n - Experience using analytics to support business decisions, answer complex commercial questions and identify opportunities for improvement.\n\n - Strong SQL skills and confidence working with large datasets to produce accurate, reliable and well-structured analysis.\n\n - Some experience using AI to responsibly accelerate your coding for analysis, as well as basic automation of day-to-day work processes\n\n - The ability to structure analytical work clearly, navigate ambiguity and turn complex findings into actionable recommendations.\n\n - Experience communicating insight to a range of audiences, including senior stakeholders, partners and colleagues from technical and non-technical backgrounds.\n\n - Strong data visualisation skills, ideally using Python or tools such as Tableau, Power BI, or similar.\n\n - A thoughtful approach to storytelling, with the ability to create polished deliverables that make insight easy to understand and act on.\n\n - Strong organisational skills, with the ability to manage multiple analytical work streams and balance competing priorities.\n\n - You may also have experience with DBT or modern data transformation workflows\n\n\n\nMore information:\n\nEnjoy fantastic perks like private healthcare & dental insurance, a generous work from abroad policy, 2-for-1 share purchase plans, an EV Scheme to further reduce carbon emissions, extra festive time off, and excellent family-friendly benefits. \n\nWe prioritise career growth with clear career paths, transparent pay bands, personal learning budgets, and regular learning days. Jump on board and supercharge your career from day one! \n\nWe're operating a hybrid model and ask that Trainliners work from the office a minimum of 60% of their time over a 12-week period. We also have a 28-day Work from Abroad policy.\n\nOur values represent the things that matter most to us and what we live and breathe everyday, in everything we do: \n\n - 💭 Think Big - We're building the future of rail \n\n - ✔️ Own It - We focus on every customer, partner and journey \n\n - 🤝  Travel Together - We're one team \n\n - ♻️ Do Good - We make a positive impact \n\nWe know that having a diverse team makes us better and helps us succeed. And we mean all forms of diversity - gender, ethnicity, sexuality, disability, nationality and diversity of thought. That's why we're committed to creating inclusive places to work, where everyone belongs and differences are valued and celebrated.\n\nInterested in finding out more about what it's like to work at Trainline? Why not check us out on L",
    "salary_text": "£0 – £55K",
    "key": "ashby:trainline:874365d1-fc59-4e29-a92f-cbc98dc06b63",
+   "is_new": false,
+   "first_seen": "2026-10-09"
+  },
+  {
+   "ats": "greenhouse",
+   "token": "deliveroo",
+   "id": "8220072",
+   "company": "Deliveroo ",
+   "role": "Senior Product Data Scientist",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8220072",
+   "posted": "2026-10-01",
+   "updated": "2026-11-30",
+   "description": "Our Global Structure\n\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.\nJoin us in our mission to transform the way people shop and eat, where impact, innovation and growth drive everything we do. Our Analytics organisation sits at the heart of Deliveroo powering decision-making across product, commercial and operations through experimentation and causal inference.\n\nWe’re looking for a Senior Data Scientist to join our London team (working hybrid, 3 days in the office). In this role, you’ll enable high-quality human-led decision-making to maximise impact.\n\nWe’re hiring multiple Senior Data Scientists across different areas of the business. Rather than hiring for one fixed team, we use the interview process to understand your strengths, interests and development areas, and then align you to the right scope, remit and team.\n\nAbout Our Analytics Organisation\n\nWe have an outstanding analytics organisation, with a mission to enable the highest quality human and machine decision-making.\n\nOur community is highly active, with guest lectures, study groups, mentorship programmes and a robust technical review process. Data Scientists can progress equally as technical leads or people managers.\n\nOur data scientists come from all kinds of backgrounds but have excellence in common. Many are formally trained in data science, many are not.\n\n&nbsp;\n\nWhat You’ll Be Doing\n\nYou will help answer questions like:\n\n- \nWhich markets/cities should we enter next?\n\n- \nHow can we incentivise good rider behaviour?\n\n- \nWhat is the impact of exclusive deals we have with restaurants?\n\n- \nHow do we optimise our compensation policy to keep our customers happy and ordering with Deliveroo?\n\n- \nWhat are the trade-offs we face when choosing between growth and profitability? How should we decide between them?\n\n- \nHow much should our pricing vary by distance and by market?\n\n- \nWhat is the optimum selection and variety of restaurants in a particular area?\n\n- \nHow do we adapt our consumer app to better suit grocery shoppers?\n\nWhat You’ll Need to Thrive\n\n- \nSignificant experience in Data Science (or similar) roles.\n\n- \nExperience leading both simple and more complex experiment designs, with the ability to proactively unpick insights to steer strategic decision making\n\n- \nGreat communication skills - in person, in writing, in code; to technical and non-technical audiences.\n\n- \nThrough solid analysis, provide clear and actionable recommendations that influence the team's roadmap.\n\n- \nEffective problem-solving, demonstrating an ability to successfully address complex and ambiguous challenges.\n\n- \nAbility to think creatively and insightfully about business problems\n\n- \nProficiency with analytical tools like R/Python and familiarity with SQL. Proficiency with Cursor/AI tools to deliver impactful, high-quality work efficiently is also valued\n\n- \nA pragmatic, flexible approach, where you most care about achieving impact\n\n- \nExcellent people skills — you'll be meeting with a range of both technical and non-technical stakeholders to translate business needs into data science problems\n\n&nbsp;\n\nWhy Join Us?\n\nAt Deliveroo, you’ll do work that matters, solving real-world problems in a three-sided marketplace that’s constantly evolving. We’re food lovers, problem solvers, community builders and more, brought together by a shared drive to make things better. Working here you can expect to:\n\n🔧 Solve meaningful problems at real scale Work on a complex, always-on marketplace that impacts millions every day.\n\n🌱 See your impact, fast Ship, test and improve ideas quickly in a low-hierarchy, high-ownership environment.\n\n🧠 Grow through challenge and ownership Take on big, ambiguous problems and accelerate your career with strong support.\n\n🌎 A culture built for builders High standards, collaboration, flexible working and continuous learning.\n\n​​💰 Share in the success you help create Competitive salary and equity options, so you’re rewarded for the impact you make.\n\n&nbsp;\n\nWe aim to create a fair process that lets your skills shine—our interview typically includes 3-4 stages. Find more about how we hire here.\n\n&nbsp;\nDiversity, Equity and Inclusion\n\nAt Deliveroo, we know that a great workplace reflects the world around us and that true diversity and inclusion make us stronger, more creative, and better at what we do. We’re committed to fostering an environment where everyone can do their best work and feel they belong.\n\nWe believe in equality of opportunity and welcome candidates from all backgrounds regardless of age, gender, ethnicity, disability, sexual orientation, gender identity, socio-economic background, religion, or belief.\n\nIf you have a disability or long-term health condition and need support to apply for one of our roles, or require any reasonable adjustments during the recruitment process, you’ll have the opportunity to let us know once you’ve submitted your application. We’ll share details on how to request support so we can ensure you have a fair and equitable experience.\n\nIf you’re excited about making a real impact in a fast-moving marketplace and growing your career alongside ambitious, supportive teams, we’d love to hear from you!\n\nPrivacy\n\nDeliveroo will process your personal information in accordance with our&nbsp;Candidate Privacy Policy.\n\nBeware of recruitment scams: DASH Brands will never ask you to pay money or share sensitive financial information during hiring — learn more about DASH Brands' legitimate recruiting process at careersatdoordash.com/recruitment-scam-awareness.",
+   "salary_text": null,
+   "key": "greenhouse:deliveroo:8220072",
    "is_new": false,
    "first_seen": "2026-10-09"
   },
@@ -669,22 +701,6 @@
   },
   {
    "ats": "ashby",
-   "token": "elevenlabs",
-   "id": "e53c5be6-5c1a-4870-ad85-8397a1f201de",
-   "company": "elevenlabs",
-   "role": "Data Engineer",
-   "location": "United Kingdom; Spain; Hungary; Bulgaria; Poland; Italy; Netherlands; France; remote",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/e53c5be6-5c1a-4870-ad85-8397a1f201de",
-   "posted": "2026-10-26",
-   "updated": "2026-10-26",
-   "description": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\n\nWe have expanded from voice into three main platforms:\n\n - ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n\n - ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n\n - ElevenAPI gives developers access to our leading AI audio foundational models.\n\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\n\n\n\n\nHOW WE WORK\n\n - High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n\n - Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n\n - AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n\n - Excellence everywhere: Everything we do should match the quality of our AI models.\n\n - Global team: We prioritize your talent, not your location.\n\n\n\n\nWHAT WE OFFER\n\n - Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n\n - Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n\n - Learning & development: ElevenLabs proactively supports professional development through an annual discretionary stipend.\n\n - Social travel: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n\n - Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n\n - Co-working: If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\n\n\nABOUT THE ROLE\n\nWe’re looking for an experienced Data Engineer to join our Data team. You will build and scale our data pipelines, establish best practices, ensure data quality, and enable self-service data access across teams.\n\n - Own and streamline data pipelines from ingestion to delivery, ensuring they are reliable, scalable, and efficient.\n\n - Implement and maintain dbt best practices, data standards, and quality controls.\n\n - Build self-service tooling and write clear documentation to empower cross-functional teams (Engineering, Revenue Operations, Growth, and others) to independently meet their data needs.\n\n - Create AI agents to serve data questions for others\n\n\n\n\nREQUIREMENTS\n\nDemonstrated experience formalising and scaling data pipelines, ideally as one of the first or early data engineers on a growing team.\n\n - Expert knowledge of dbt (required).\n\n - Proficiency with tools across the modern data stack (Python, SQL, BI tools).\n\n - Strong infra fundamentals (Terraform or other infrastructure as code, GCP or other cloud providers)\n\n - Structured thinking; ability to simplify complex, messy data into clear structures.\n\n - Strong ability to understand varied stakeholder requirements and build generalised solutions.\n\n\n\n\nLOCATION\n\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, Warsaw, New York.\n\n\n\n#LI-Remote\n\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.",
-   "salary_text": null,
-   "key": "ashby:elevenlabs:e53c5be6-5c1a-4870-ad85-8397a1f201de",
-   "is_new": false,
-   "first_seen": "2026-10-09"
-  },
-  {
-   "ats": "ashby",
    "token": "trainline",
    "id": "ce591ff8-7272-4e1a-8a61-1769e0342249",
    "company": "trainline",
@@ -810,22 +826,6 @@
    "key": "lever:zopa:b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0",
    "is_new": false,
    "first_seen": "2026-11-17"
-  },
-  {
-   "ats": "ashby",
-   "token": "faculty",
-   "id": "0b6ad03f-8633-47ef-9dec-a8eb3cebf9b2",
-   "company": "faculty",
-   "role": "Data Scientist ",
-   "location": "London; remote",
-   "url": "https://jobs.ashbyhq.com/faculty/0b6ad03f-8633-47ef-9dec-a8eb3cebf9b2",
-   "posted": "2026-11-17",
-   "updated": "2026-11-17",
-   "description": "WHY FACULTY? \n\n\nWe established Faculty in 2014 because we thought that AI would be the most important technology of our time. Since then, we’ve worked with over 350 global customers to transform their performance through human-centric AI. You can read about our real-world impact here https://faculty.ai/impact.\n\n\n\nWe don’t chase hype cycles. We innovate, build and deploy responsible AI which moves the needle - and we know a thing or two about doing it well. We bring an unparalleled depth of technical, product and delivery expertise to our clients who span government, finance, retail, energy, life sciences and defence.\n\n\n\nOur business, and reputation, is growing fast and we’re always on the lookout for individuals who share our intellectual curiosity and desire to build a positive legacy through technology.\n\n\n\nAI is an epoch-defining technology, join a company where you’ll be empowered to envision its most powerful applications, and to make them happen.\n\n\n\nABOUT THE TEAM\n\n\n\nOur Energy, Transition and Environment business unit is pioneering meaningful change in the clean energy revolution. Our vision is to accelerate the transition to net-zero emissions and drive efficiencies for a new era of utility companies.\n\n \n\nWe believe that the responsible, and intelligent, deployment of AI is critical to the success of this mission. We partner with a wide range of clients - from major energy operators, to GreenTech startups, and national infrastructure providers - to build solutions which return measurable impact and move us towards a smarter, cleaner, and more sustainable world.\n\n \n\n\n\nABOUT THE ROLE:\n\n\nAs a Data Scientist II at Faculty, you will lead the design of end-to-end analytical approaches, developing high-quality models that solve complex, multi-faceted business problems. Joining our Applied AI division, you will leverage advanced programming to turn high-level client needs into rigorous mathematical frameworks. \n\nThis role is for an ambitious practitioner ready to own the delivery of robust, scalable model components while ensuring every solution is mathematically sound and ethically responsible. You will play a vital part in pushing our technical boundaries and mentoring others.\n\n \n \n\n\nWHAT YOU'LL BE DOING:\n\n\n - Designing and implementing core data science approaches for project workstreams, including the selection of optimal algorithms and validation strategies.\n\n - Combining deep domain expertise with advanced machine learning techniques to solve unique and complex business challenges.\n\n - Owning the end-to-end delivery of specific model components, ensuring they are scalable, robust, and mathematically precise.\n\n - Developing innovative algorithms or adapting existing frameworks to meet bespoke client requirements and technical constraints.\n\n - Building the software architecture required to wrap models and agentic workflows into production-grade, reliable environments.\n\n - Supporting Level 1 Data Scientists by providing technical guidance and conducting rigorous peer reviews on modeling tasks.\n\n - Managing personal delivery timelines while proactively identifying and mitigating technical risks or data limitations within projects.\n\n \n \n\n\nWHO WE'RE LOOKING FOR:\n\n\n - You possess expertise in statistical modeling and deep learning frameworks, such as PyTorch or TensorFlow, to implement complex paradigms.\n\n - You are disciplined in extracting valid insights from messy or incomplete datasets, ensuring solutions remain robust under uncertainty.\n\n - You have the ability to translate high-level, ambiguous client needs into actionable data science requirements and mathematical frameworks.\n\n - You promote a culture of shared best practices, ensuring all AI development is transparent, ethical, and held to high peer-reviewed standards.\n\n - You are a clear communicator who can manage technical discussions with customers and articulate project feasibility and delivery timelines.\n\n - You are highly proficient in advanced Python and harness frameworks, capable of building the architectures necessary for production-grade AI.\n\n\n\n\nOUR INTERVIEW PROCESS\n\n \n\n 1. Talent Team Screen (30 minutes)\n\n 2. Take Home Technical Assessment\n\n 3. Technical Interview (90 minutes)\n\n 4. Commercial Interview (60 minutes)\n\n\n\n\n\n\n\n\n\n\nOUR RECRUITMENT ETHOS\n\n\n\n\nWe aim to grow the best team - not the most similar one. We know that diversity of individuals fosters diversity of thought, and that strengthens our principle of seeking truth. And we know from experience that diverse teams deliver better work, relevant to the world in which we live. We’re united by a deep intellectual curiosity and desire to use our abilities for measurable positive impact. We strongly encourage applications from people of all backgrounds, ethnicities, genders, religions and sexual orientations.\n\n\n\nIf you don’t feel you meet all the requirements, but are excited by the role and know you bring some key strengths, please don't hesitate in applying as you might be right for this role, or other roles. We are open to conversations about part-time hours. \n\n\n\nA note on AI: we're happy for you to use it for research and interview prep, but please don't use it to generate answers during live interviews. We also use an AI note-taker (Metaview) in interviews so interviewers can stay present (which you can opt out of just let us know,) and every application is reviewed by a human, never decided by AI.\n\n",
-   "salary_text": null,
-   "key": "ashby:faculty:0b6ad03f-8633-47ef-9dec-a8eb3cebf9b2",
-   "is_new": false,
-   "first_seen": "2026-10-23"
   },
   {
    "ats": "greenhouse",
