@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T17:22:14Z",
+ "generated_at": "2026-12-02T00:14:35Z",
  "counts": {
-  "matches": 44,
-  "new": 0,
+  "matches": 46,
+  "new": 3,
   "boards_ok": 27,
   "boards_failed": 1
  },
@@ -10,17 +10,17 @@
   {
    "ats": "greenhouse",
    "token": "swordhealth",
-   "open_jobs": 19
+   "open_jobs": 18
   },
   {
    "ats": "greenhouse",
    "token": "prolific",
-   "open_jobs": 33
+   "open_jobs": 32
   },
   {
    "ats": "greenhouse",
    "token": "monzo",
-   "open_jobs": 59
+   "open_jobs": 61
   },
   {
    "ats": "greenhouse",
@@ -30,17 +30,17 @@
   {
    "ats": "greenhouse",
    "token": "cleo",
-   "open_jobs": 15
+   "open_jobs": 13
   },
   {
    "ats": "greenhouse",
    "token": "tide",
-   "open_jobs": 90
+   "open_jobs": 100
   },
   {
    "ats": "greenhouse",
    "token": "gocardless",
-   "open_jobs": 22
+   "open_jobs": 21
   },
   {
    "ats": "greenhouse",
@@ -70,7 +70,7 @@
   {
    "ats": "ashby",
    "token": "anima",
-   "open_jobs": 11
+   "open_jobs": 10
   },
   {
    "ats": "ashby",
@@ -90,17 +90,17 @@
   {
    "ats": "ashby",
    "token": "paddle",
-   "open_jobs": 13
+   "open_jobs": 12
   },
   {
    "ats": "ashby",
    "token": "oviva",
-   "open_jobs": 30
+   "open_jobs": 29
   },
   {
    "ats": "ashby",
    "token": "multiverse",
-   "open_jobs": 21
+   "open_jobs": 19
   },
   {
    "ats": "ashby",
@@ -110,37 +110,37 @@
   {
    "ats": "ashby",
    "token": "faculty",
-   "open_jobs": 91
+   "open_jobs": 98
   },
   {
    "ats": "ashby",
    "token": "tem",
-   "open_jobs": 20
+   "open_jobs": 19
   },
   {
    "ats": "lever",
    "token": "palantir",
-   "open_jobs": 298
+   "open_jobs": 303
   },
   {
    "ats": "lever",
    "token": "veeva",
-   "open_jobs": 863
+   "open_jobs": 876
   },
   {
    "ats": "lever",
    "token": "zopa",
-   "open_jobs": 32
+   "open_jobs": 33
   },
   {
    "ats": "lever_eu",
    "token": "numan",
-   "open_jobs": 7
+   "open_jobs": 8
   },
   {
    "ats": "lever_eu",
    "token": "ivcevidensia",
-   "open_jobs": 572
+   "open_jobs": 573
   }
  ],
  "discovered_tokens": [
@@ -171,7 +171,7 @@
   {
    "ats": "greenhouse",
    "token": "deliveroo",
-   "open_jobs": 201,
+   "open_jobs": 197,
    "matching": 3
   },
   {
@@ -189,25 +189,25 @@
   {
    "ats": "ashby",
    "token": "elevenlabs",
-   "open_jobs": 105,
+   "open_jobs": 107,
    "matching": 2
   },
   {
    "ats": "ashby",
    "token": "trainline",
-   "open_jobs": 40,
+   "open_jobs": 42,
    "matching": 4
   },
   {
    "ats": "greenhouse",
    "token": "ohme",
-   "open_jobs": 20,
+   "open_jobs": 21,
    "matching": 2
   },
   {
    "ats": "ashby",
    "token": "teya",
-   "open_jobs": 110,
+   "open_jobs": 106,
    "matching": 2
   }
  ],
@@ -219,6 +219,70 @@
   }
  ],
  "jobs": [
+  {
+   "ats": "ashby",
+   "token": "faculty",
+   "id": "cca578f2-21bf-4098-8c35-261b43255152",
+   "company": "faculty",
+   "role": "Lead Data Scientist",
+   "location": "London; remote",
+   "url": "https://jobs.ashbyhq.com/faculty/cca578f2-21bf-4098-8c35-261b43255152",
+   "posted": "2026-12-01",
+   "updated": "2026-12-01",
+   "description": "WHY FACULTY? \n\n\nWe established Faculty in 2014 because we thought that AI would be the most important technology of our time. Since then, we’ve worked with over 350 global customers to transform their performance through human-centric AI. You can read about our real-world impact here https://faculty.ai/impact.\n\n\n\nWe don’t chase hype cycles. We innovate, build and deploy responsible AI which moves the needle - and we know a thing or two about doing it well. We bring an unparalleled depth of technical, product and delivery expertise to our clients who span government, finance, retail, energy, life sciences and defence.\n\n\n\nOur business, and reputation, is growing fast and we’re always on the lookout for individuals who share our intellectual curiosity and desire to build a positive legacy through technology.\n\n\n\nAI is an epoch-defining technology, join a company where you’ll be empowered to envision its most powerful applications, and to make them happen.\n\n\n\nAbout Frontier\n\nFaculty Frontier™ is a decision operating system. It puts AI to work on the decisions that matter most to large organisations, such as where to invest, how to allocate resources, and when to act.\n\nEvery enterprise is investing heavily in AI, but few are confident it will improve performance. Too often it goes to what’s easy to automate, disconnected from the decisions that actually move the business.\n\nFrontier works backwards from objectives like revenue, margin and risk to the decisions that drive them, then connects the data, models and agents those decisions need into a world model of the business. Teams simulate and optimise options with ADA, our AI decision agent, and every decision is tracked against its outcome so the system keeps learning. Our ambition is to make business decisions as easy to navigate as getting around a city.\n\nWe don’t believe in AI that thinks for people. We believe in AI that helps people think, with humans and agents working together inside a decision system.\n\nCustomers start with one high-value decision and prove value in weeks. Over months they connect it into a wider decision network, and over years they build an adaptive enterprise.\n\nFrontier is built by Faculty, an AI company that has delivered more than 400 systems since 2014 and is now part of Accenture.\n\n\n\nAbout the team\n\nThe Faculty Frontier TM product is our ambitious vision to create the first enterprise-grade platform that unifies decision intelligence with AI Agents to optimise real-world outcomes of critical processes across large-scale organisations. You will work on highly complex and consequential problems across the real economy, with particular focus on healthcare and life sciences.\n\n\n\nAbout the role\n\nAs a Lead Data Scientist in the Frontier team, you’ll play a critical role spanning sales enablement and technical delivery for our flagship Frontier platform. Your work will cover the full project lifecycle: from scoping solutions and articulating value to clients, to shaping strategic roadmaps and leading cross-functional delivery squads. This role calls for strong technical ownership, direct client partnership, and active mentorship of data science talent to drive high-impact AI deployments.\n\n\n\nWhat you'll be doing:\n\nSolution Scoping, Architecture & Technical Pre-Sales\n\n - Lead technical discovery sessions with senior client stakeholders to break down complex business problems into viable AI, data science, and technical requirements.\n\n - Design and architect scalable, secure, and production-ready AI solutions and Proof-of-Values (PoVs) that demonstrate clear ROI.\n\n - Deliver compelling product and technical demonstrations, acting as the primary subject matter expert (SME) bridging sales, data science, and product teams.\n\n - Lead AI strategy work for potential Frontier customers.\n\nApplied Data Science & AI Systems Deployment\n\n - Lead the technical delivery of Frontier delivery projects.\n\n - Develop, prototype, and refine advanced ML/AI models and data pipelines tailored to client environments.\n\n - Maintain high standards of code quality, testing, safety, and performance for all deployed client solutions and product extensions.\n\nTechnical Leadership & Cross-Functional Collaboration\n\n - Lead and mentor technical teams (data scientists, and engineers) while coaching non-technical sales and delivery partners.\n\n - Partner closely with Product Management and Engineering to feed client insights, feature requests, and market friction back into the core product roadmap.\n\n\n\nWho we're looking for:\n\n - You have deep technical expertise in machine learning and a command of diverse statistical and data science methodologies (e.g., supervised/unsupervised learning, Bayesian inference, time-series analysis).\n\n - You possess strong Python skills and excellent proficiency with core data science libraries (NumPy, Pandas, Scikit-Learn), plus familiarity with deep-learning frameworks (TensorFlow, PyTorch).\n\n - You have proven experience leading data science projects, making key decisions on technical direction, model selection, and architecture.\n\n - You are an exceptional communicator, capable of translating complex business problems into mathematical frameworks and presenting persuasive technical solutions to senior audiences.\n\n - You possess a strategic, product-oriented mindset, deeply understanding user needs and connecting them to the value delivered by a technical product like Frontier.\n\n - You are passionate about developing people and have experience formally managing or mentoring other technical professionals.\n\n - You bring essential commercial experience, particularly in client-facing work or consulting, and are motivated to deliver innovative work successfully to strict timelines.\n\n - You have experience supporting sales processes, demonstrating product value to prospective clients, and helping close commercial opportunities.\n\n\nInterview Process\n\n 1. Talent Screen (30 mins)\n\n 2. Technical Assessment (60 mins)\n\n 3. On–site interview: co",
+   "salary_text": null,
+   "key": "ashby:faculty:cca578f2-21bf-4098-8c35-261b43255152",
+   "is_new": true,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "ats": "ashby",
+   "token": "faculty",
+   "id": "8b6f4e77-b8ce-4205-8e29-81268a1ed749",
+   "company": "faculty",
+   "role": "Senior Data Engineer",
+   "location": "London; remote",
+   "url": "https://jobs.ashbyhq.com/faculty/8b6f4e77-b8ce-4205-8e29-81268a1ed749",
+   "posted": "2026-12-01",
+   "updated": "2026-12-01",
+   "description": "WHY FACULTY? \n\n\nWe established Faculty in 2014 because we thought that AI would be the most important technology of our time. Since then, we’ve worked with over 350 global customers to transform their performance through human-centric AI. You can read about our real-world impact here https://faculty.ai/impact.\n\n\n\nWe don’t chase hype cycles. We innovate, build and deploy responsible AI which moves the needle - and we know a thing or two about doing it well. We bring an unparalleled depth of technical, product and delivery expertise to our clients who span government, finance, retail, energy, life sciences and defence.\n\n\n\nOur business, and reputation, is growing fast and we’re always on the lookout for individuals who share our intellectual curiosity and desire to build a positive legacy through technology.\n\n\n\nAI is an epoch-defining technology, join a company where you’ll be empowered to envision its most powerful applications, and to make them happen.\n\n\n\nAbout Frontier\n\nFaculty Frontier™ is a decision operating system. It puts AI to work on the decisions that matter most to large organisations, such as where to invest, how to allocate resources, and when to act.\n\nEvery enterprise is investing heavily in AI, but few are confident it will improve performance. Too often it goes to what’s easy to automate, disconnected from the decisions that actually move the business.\n\nFrontier works backwards from objectives like revenue, margin and risk to the decisions that drive them, then connects the data, models and agents those decisions need into a world model of the business. Teams simulate and optimise options with ADA, our AI decision agent, and every decision is tracked against its outcome so the system keeps learning. Our ambition is to make business decisions as easy to navigate as getting around a city.\n\nWe don’t believe in AI that thinks for people. We believe in AI that helps people think, with humans and agents working together inside a decision system.\n\nCustomers start with one high-value decision and prove value in weeks. Over months they connect it into a wider decision network, and over years they build an adaptive enterprise.\n\nFrontier is built by Faculty, an AI company that has delivered more than 400 systems since 2014 and is now part of Accenture.\n\n\n\nAbout the role\n\nFrontier is Faculty's decision-intelligence platform. Part of the value of Frontier comes from allowing AI agents to interface with assets (e.g. models and data) that an organisation owns, put in a governed layer called the Index. This role owns the data behind that — building the connections that put customer data into the Index, getting that data into a shape agents can query reliably, and deploying the models and services that power the decisions and analyses. You'll sit between our platform engineers, our data scientists and our customers, and spend real time with all three.\n\n\n\nWhat you'll be doing\n\n - Building data connections into the Frontier: Python services (FastAPI, MCP) that expose curated customer data to AI agents, with well-designed schemas, descriptions and read-only guardrails.\n\n - Getting customer data ready for the Index: profiling and modelling data in customer warehouses, building pipelines and aggregations, and designing semantic layers that agents can query reliably.\n\n - Designing for sensitive data by construction: aggregation, access boundaries and PII-safe pipelines, so the right data — and only the right data — ever reaches an agent.\n\n - Deploying ML models and forecasting services onto the Index: containerising, deploying and operating model-backed tools on our AWS infrastructure so agents can call them.\n\n - Owning what you ship: CI/CD, monitoring, and troubleshooting data and service issues in our environments and our customers'.\n\n - Collaborating with platform engineers, data scientists and customer teams to agree data requirements and safeguard data integrity.\n   \n   \n\nWho we're looking for\n\n - You bring significant experience in data engineering, with strong SQL and Python — the tools of the daily work here.\n\n - You have experience implementing ETL/ELT pipelines.\n\n - You have hands-on experience with at least one major cloud data warehouse (BigQuery, Snowflake, Databricks, Athena or Redshift) and solid data-modelling fundamentals; our customers' stacks vary, so breadth and adaptability matter more than depth in any one vendor.\n\n - You've built and consumed APIs, and you're comfortable shipping and running services, not just pipelines.\n\n - You have working knowledge of cloud infrastructure, ideally AWS — containers, infrastructure-as-code (we use Terraform and Helm), CI/CD — enough to deploy and operate what you build. You don't need to be a platform engineer; we have those.\n\n - You've taken ML models into production, or have the engineering fundamentals and the appetite to do so.\n\n - You're comfortable working directly with customers on imperfect, messy data, and you handle sensitive data with care as a matter of course.\n\n - You communicate and collaborate well, with technical and non-technical colleagues alike.\n\n - At the senior level, you bring a supportive approach to mentoring, helping less experienced engineers on the team grow.\n\n - It would be a bonus if you have experience preparing data for LLM or agent consumption — MCP, semantic layers (dbt, Cube), or designing tools for AI systems.\n   \n   \n\nOur Interview Process\n\n 1. Talent Team Screen (30 mins)\n\n 2. Pair Programming Interview (90 mins)\n\n 3. System Design (90 mins)\n\n 4. Principles interview (45 mins)\n\n\n\n\nOUR RECRUITMENT ETHOS\n\n\n\n\nWe aim to grow the best team - not the most similar one. We know that diversity of individuals fosters diversity of thought, and that strengthens our principle of seeking truth. And we know from experience that diverse teams deliver better work, relevant to the world in which we live. We’re united by a deep intellectual curiosity and desire to use our abilities for measurable positive impact. We stron",
+   "salary_text": null,
+   "key": "ashby:faculty:8b6f4e77-b8ce-4205-8e29-81268a1ed749",
+   "is_new": true,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "ats": "ashby",
+   "token": "faculty",
+   "id": "7b657d59-da4e-492a-a8ef-2a0364f9345a",
+   "company": "faculty",
+   "role": "Data Engineer",
+   "location": "London; remote",
+   "url": "https://jobs.ashbyhq.com/faculty/7b657d59-da4e-492a-a8ef-2a0364f9345a",
+   "posted": "2026-12-01",
+   "updated": "2026-12-01",
+   "description": "WHY FACULTY? \n\n\nWe established Faculty in 2014 because we thought that AI would be the most important technology of our time. Since then, we’ve worked with over 350 global customers to transform their performance through human-centric AI. You can read about our real-world impact here https://faculty.ai/impact.\n\n\n\nWe don’t chase hype cycles. We innovate, build and deploy responsible AI which moves the needle - and we know a thing or two about doing it well. We bring an unparalleled depth of technical, product and delivery expertise to our clients who span government, finance, retail, energy, life sciences and defence.\n\n\n\nOur business, and reputation, is growing fast and we’re always on the lookout for individuals who share our intellectual curiosity and desire to build a positive legacy through technology.\n\n\n\nAI is an epoch-defining technology, join a company where you’ll be empowered to envision its most powerful applications, and to make them happen.\n\n\n\nAbout Frontier\n\nFaculty Frontier™ is a decision operating system. It puts AI to work on the decisions that matter most to large organisations, such as where to invest, how to allocate resources, and when to act.\n\nEvery enterprise is investing heavily in AI, but few are confident it will improve performance. Too often it goes to what’s easy to automate, disconnected from the decisions that actually move the business.\n\nFrontier works backwards from objectives like revenue, margin and risk to the decisions that drive them, then connects the data, models and agents those decisions need into a world model of the business. Teams simulate and optimise options with ADA, our AI decision agent, and every decision is tracked against its outcome so the system keeps learning. Our ambition is to make business decisions as easy to navigate as getting around a city.\n\nWe don’t believe in AI that thinks for people. We believe in AI that helps people think, with humans and agents working together inside a decision system.\n\nCustomers start with one high-value decision and prove value in weeks. Over months they connect it into a wider decision network, and over years they build an adaptive enterprise.\n\nFrontier is built by Faculty, an AI company that has delivered more than 400 systems since 2014 and is now part of Accenture.\n\n\n\nAbout the role\n\nFrontier is Faculty's decision-intelligence platform. Part of the value of Frontier comes from allowing AI agents to interface with assets (e.g. models and data) that an organisation owns, put in a governed layer called the Index. This role owns the data behind that — building the connections that put customer data into the Index, getting that data into a shape agents can query reliably, and deploying the models and services that power the decisions and analyses. You'll sit between our platform engineers, our data scientists and our customers, and spend real time with all three.\n\n\n\nWhat you'll be doing\n\n - Building data connections into the Frontier: Python services (FastAPI, MCP) that expose curated customer data to AI agents, with well-designed schemas, descriptions and read-only guardrails.\n\n - Getting customer data ready for the Index: profiling and modelling data in customer warehouses, building pipelines and aggregations, and designing semantic layers that agents can query reliably.\n\n - Designing for sensitive data by construction: aggregation, access boundaries and PII-safe pipelines, so the right data — and only the right data — ever reaches an agent.\n\n - Deploying ML models and forecasting services onto the Index: containerising, deploying and operating model-backed tools on our AWS infrastructure so agents can call them.\n\n - Owning what you ship: CI/CD, monitoring, and troubleshooting data and service issues in our environments and our customers'.\n\n - Collaborating with platform engineers, data scientists and customer teams to agree data requirements and safeguard data integrity.\n   \n   \n\nWho we're looking for\n\n - You bring significant experience in data engineering, with strong SQL and Python — the tools of the daily work here.\n\n - You have experience implementing ETL/ELT pipelines.\n\n - You have hands-on experience with at least one major cloud data warehouse (BigQuery, Snowflake, Databricks, Athena or Redshift) and solid data-modelling fundamentals; our customers' stacks vary, so breadth and adaptability matter more than depth in any one vendor.\n\n - You've built and consumed APIs, and you're comfortable shipping and running services, not just pipelines.\n\n - You have working knowledge of cloud infrastructure, ideally AWS — containers, infrastructure-as-code (we use Terraform and Helm), CI/CD — enough to deploy and operate what you build. You don't need to be a platform engineer; we have those.\n\n - You've taken ML models into production, or have the engineering fundamentals and the appetite to do so.\n\n - You're comfortable working directly with customers on imperfect, messy data, and you handle sensitive data with care as a matter of course.\n\n - You communicate and collaborate well, with technical and non-technical colleagues alike.\n\n - It would be a bonus if you have experience preparing data for LLM or agent consumption — MCP, semantic layers (dbt, Cube), or designing tools for AI systems.\n   \n   \n\nOur Interview Process\n\n 1. Talent Team Screen (30 mins)\n\n 2. Pair Programming Interview (90 mins)\n\n 3. System Design (90 mins)\n\n 4. Principles interview (45 mins)\n\n\n\n\nOUR RECRUITMENT ETHOS\n\n\n\n\nWe aim to grow the best team - not the most similar one. We know that diversity of individuals fosters diversity of thought, and that strengthens our principle of seeking truth. And we know from experience that diverse teams deliver better work, relevant to the world in which we live. We’re united by a deep intellectual curiosity and desire to use our abilities for measurable positive impact. We strongly encourage applications from people of all backgrounds, ethnicities, genders, religions and sexual orientations.\n\n\n\nIf yo",
+   "salary_text": null,
+   "key": "ashby:faculty:7b657d59-da4e-492a-a8ef-2a0364f9345a",
+   "is_new": true,
+   "first_seen": "2026-12-02"
+  },
+  {
+   "ats": "greenhouse",
+   "token": "monzo",
+   "id": "6180814",
+   "company": "Monzo",
+   "role": "Senior Data Scientist",
+   "location": "Cardiff, London or Remote (UK)",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/6180814",
+   "posted": "2024-08-15",
+   "updated": "2026-12-01",
+   "description": "🚀 We’re on a mission to make money work for everyone.\n\nWe’re waving goodbye to the complicated and confusing ways of traditional banking.\n\nAfter starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp;personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and&nbsp;combine their pensions with us.&nbsp;\n\nWith our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!\n\nWe’re not only about selling products - we want to solve problems and change lives through Monzo.\n\n&nbsp;\n📍London | UK remote | 💰 £80,000 to £95,000 + Incentive Awards tied to your performance + Benefits | Hear from the team\n\nAbout our Data Science Team:\n\nWe're looking for a Senior Product Data Scientist excited to help build the bank of the future. You'll have the opportunity to super charge our user engagement in 2025 and help us to build a bank that customers truly love.\n\nAt Monzo, we're building a bank that is fair, transparent and a delight to use. We’re growing extremely fast and have over 11 million customers in the UK. We’ve built a product that people love and more than 80% of our growth comes from word of mouth and referrals.\n\nEnable Monzo to Make Better Decisions, Faster\n\nWe have a strong culture of data-driven decision making across the whole company. And we're great believers in powerful, real-time analytics and empowerment of the wider business. All our data lives in one place and is super easy to use. 90% of day-to-day data-driven decisions are covered by self-serve analytics through Looker which gives data scientists the head space to focus on more impactful business questions and analyses.\n\nHow we hire\n\nWe are excited to be expanding and are hiring for multiple roles across our Data Science teams! Whether your interests lie in Borrowing, Growth, Payments, Fincrime, Wealth, or Core, we are looking for talented individuals with a versatile skill set to contribute across our squads. While we allocate teams after the interview process, we aim to match your skills and aspirations with the most suitable role. Throughout the process, you will meet team members from across our Data Science collectives, who will guide you through the opportunities available. Join us and be part of shaping our future!\n\nWhat you’ll be working on&nbsp;\n\nWe work in cross-functional squads where every data scientist is a member of a central data discipline and fully embedded into 1 product squad alongside engineers, designers, marketers, product managers etc.\n\nYour day-to-day&nbsp;&nbsp;&nbsp;\n\n- Applying your expertise in quantitative analysis, data mining, and the presentation of data to see beyond the numbers and understand how our users interact with our products and how those insights can inform our product strategy\n\n- Guide and enable product teams to measure things that matter; initiate or help run A/B experiments to keep improving everything we do\n\n- Drive together with the finance team a unified company-wide understanding of the lifetime value of our users and how different product features are impacting user profitability\n\n- Liaise with engineers to keep making sure we collect the right data to produce relevant business insights\n\nYou should apply if:\n\nWhat we’re doing here at Monzo excites you!\n\n- You're impact driven and eager to have a real positive impact on the company, product, users and very importantly your colleagues as well\n\n- You're commercially minded and can put numbers into business perspective\n\n- You’re as comfortable getting hands-on as taking a step back and thinking strategically\n\n- You have a self-starter mindset; you proactively identify issues and opportunities and tackle them without being told to do so\n\n- You're a team player whom your colleagues can rely on\n\n- You have solid grounding in SQL and preferably Python\n\n- You have experience in conducting large scale A/B experiments\n\nThe Interview Process:\n\nOur interview process involves three main stages:&nbsp;\n\n- Recruiter Call\n\n- Initial Call&nbsp;\n\n- Technical Interview\n\n- Final Interview including a case study and collaboration interview&nbsp;\n\nOur average process takes around 2-3 weeks but we will always work around your availability.&nbsp;\n\nYou will have the chance to speak to our recruitment team at various points during your process.\n\nWhat’s in it for you:\n\n💰 £80,000 to £95,000 + Incentive Awards tied to your performance + Benefits\n\n✈️ We can help you relocate to the UK&nbsp;\n\n✅ We can sponsor visas&nbsp;\n\n📍This role can be based in our London office, but we're open to distributed working within the UK (with ad hoc meetings in London).\n\n⏰ We offer flexible working hours and trust you to work enough hours to do your job well, at times that suit you and your team.\n\n📚Learning budget of £1,000 a year for books, training courses and conferences\n\n➕And much more, see our full list of benefits here\n\nIf you prefer to work part-time, we'll make this happen whenever we can - whether this is to help you meet other commitments or strike a great work-life balance.\n\n&nbsp;\n\n#LI-NB2 #LI-Remote\n\nEqual opportunities for everyone\n\nDiversity and inclusion are a priority for us and we’re making sure we have lots of support for all of our people to grow at Monzo. At Monzo, we’re embracing diversity by fostering an inclusive environment for all people to do the best work of their lives with us. This is integral to our mission of making money work for everyone. You can read more in our blog, 2026 Diversity and Inclusion Report and 2025 Gender Pay Gap Report.\n\nWe’re an equal opportunity employer. All applicants will be considered for employment without attention to age, ethnicity, religion, sex, sexual orientation",
+   "salary_text": null,
+   "key": "greenhouse:monzo:6180814",
+   "is_new": false,
+   "first_seen": "2026-10-09"
+  },
   {
    "ats": "greenhouse",
    "token": "monzo",
@@ -396,22 +460,6 @@
    "first_seen": "2026-10-09"
   },
   {
-   "ats": "ashby",
-   "token": "tem",
-   "id": "9d3b99f8-8b01-4bd9-99e0-a037aadc0b2e",
-   "company": "tem",
-   "role": "Senior Data Engineer",
-   "location": "United Kingdom; remote",
-   "url": "https://jobs.ashbyhq.com/tem/9d3b99f8-8b01-4bd9-99e0-a037aadc0b2e",
-   "posted": "2026-09-10",
-   "updated": "2026-09-10",
-   "description": "📈 Who We Are:\n\nWe are rebuilding the energy transaction, making it transparent and fair.\n\nWe're rebuilding how energy is bought and sold. That means cutting out middlemen, connecting businesses directly with renewable generators, and ensuring every transaction is traceable and transparent.\n\nWe're a 180+ person team - operators, data scientists, engineers, customer champions and energy experts - backed by top-tier investors including Lightspeed Venture Partners, Hitachi Ventures, Allianz, AlbionVC and Atomico. We closed a $75M Series B round in early 2026, taking our total funding to $94M, and we now power energy for over 4,000 UK businesses across 8,500+ sites, with over £75m in value returned to businesses and generators so far.\n\nWe're a technology company solving the energy industry, not an energy company. Some people call us a neo-utility, the neo-bank idea, applied to energy.\n\nThe industry is noticing. We were crowned Europe's Most Exciting Tech Company at the GP Bullhound Allstars awards https://www.gpbullhound.com/articles/allstars-awards-2026-winners-announced/, came in at #6 on LinkedIn's Top Startups 2026 https://www.linkedin.com/pulse/linkedin-top-startups-2026-20-uk-companies-rise-linkedin-news-uk-xoffc in the UK, #7 on the Scaling Europe 50 https://scalingeurope.co.uk/ of Europe's fastest-growing companies, and #14 on Sifted's AI 100 https://lnkd.in/p/ehxWgJyc.\n\nLearn more about us on our website https://www.tem.energy/.\n\n\n\n\nTHE ROLE\n\nWe're hiring a Senior Data Engineer.\n\nData sits at the core of what tem does. Our time-series data is the spine that runs from pricing through to billing: every transaction depends on it working. You'll be working across a genuinely varied set of workloads: textual data, time-series data, and event streams, each with its own ingestion and reliability challenges, including TSDS.\n\nYou'll join our Data Service team of 4, owning the design, reliability, and recovery strategy of specific ingestion pipelines and systems end-to-end. This is an individual contributor role: no team to manage, full ownership of the work you do. The team has more work than hands right now, and this role exists to close that gap so the business can move faster on the data it depends on.\n\nYou'll also work closely with our AI initiatives as they grow: the platform you own increasingly becomes the foundation those efforts depend on.\n\nYou will:\n\n - Own the design, reliability, and recovery strategy for the ingestion pipelines and systems in your domain.\n\n - Maintain and improve the data platform, including working through the existing tech debt backlog.\n\n - Build monitoring and alerting so issues surface before they become incidents.\n\n - Set the data quality checks that make an SLA commitment possible, and hold the line on them.\n\n - Help take the number of data products with a defined SLA from 2 to 10.\n\n\n\n\nRESPONSIBILITIES\n\nData Ingestion\n\n - Own the design, reliability, and resilience of ingestion pipelines end-to-end, including TSDS, with a clear recovery strategy when things break.\n\n - Build and maintain ETL/ELT pipelines for new and existing data sources.\n\n - Decide the right approach (batch vs. streaming) for each pipeline in your domain, including high-scale, low-latency requirements for time-series data.\n\n - Set data quality checks that make an SLA commitment possible, and hold the line on them.\n\nPlatform Maintenance\n\n - Own the day-to-day reliability of the data platform: monitoring, testing, and fixing issues before they become firefights.\n\n - Own code quality and standards for the systems you're responsible for, including CI checks (linting, tests, coverage).\n\n - Work through the existing tech debt backlog, prioritising fixes that unblock SLA commitments.\n\n - Optimise pipelines for performance and cost as data volumes grow.\n\n - Handle the failure modes specific to energy data: late arrivals, reprocessing, backfills.\n\nMonitoring & Alerting\n\n - Build and improve observability across your systems so problems surface before they cause downstream impact.\n\n - Set up alerting tied to the SLAs the team is committing to.\n\n - Investigate and resolve issues within your domain, escalating genuinely cross-system problems.\n\nSupporting Expansion\n\n - Help scope and prepare the platform for new data sources tied to international expansion.\n\n - Flag where current architecture won't hold up as scope grows, even if fixing it isn't your call to make alone.\n\n - Work closely with the AI team as their data needs on the platform grow.\n\n\n\n\nREQUIREMENTS\n\nMust haves\n\n - Strong Python skills, with proven experience building and maintaining production data pipelines.\n\n - Experience owning the design, reliability, and resilience of a data pipeline or system end-to-end, not just writing pipeline code.\n\n - AWS or GCP experience.\n\n - Great communication skills, comfortable working directly with stakeholders to scope and agree SLAs, and explaining technical trade-offs to non-technical audiences.\n\n - Strong team player, comfortable working independently against a backlog and making judgement calls on prioritisation, while fitting into an existing team of 4.\n\n - Terraform experience.\n\nBonus points\n\n - Experience with time-series data at scale.\n\n - Experience with modern data stack tooling (Airflow, Snowflake, BigQuery, Redshift, ClickHouse).\n\n - Experience in energy or climate tech.\n\n - Background in high-growth startups or scale-ups.\n\n - Genuine interest in how AI tooling and workflows intersect with data engineering.\n\nWe're open to someone who doesn't tick every box here, as long as they bring solid AWS or GCP experience and the ability to own their own work end-to-end.\n\n\n\n\nBENEFITS & PERKS\n\n - Salary aligned to internal benchmarks and reviewed twice a year.\n\n - Stock options so everyone has ownership in our mission.\n\n - 25 days holiday plus public holidays. Swap public holidays for the ones that matter most to you, and enjoy your birthday off.\n\n - Remote first and flexible working, with clear core hou",
-   "salary_text": "£82,700 – £93,350 • Offers Equity",
-   "key": "ashby:tem:9d3b99f8-8b01-4bd9-99e0-a037aadc0b2e",
-   "is_new": false,
-   "first_seen": "2026-10-09"
-  },
-  {
    "ats": "greenhouse",
    "token": "deliveroo",
    "id": "8202582",
@@ -420,7 +468,7 @@
    "location": "London, England",
    "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8202582",
    "posted": "2026-09-18",
-   "updated": "2026-11-27",
+   "updated": "2026-12-01",
    "description": "Our Global Structure\n\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.\nAbout Deliveroo\n\nOur mission is to transform the way people shop and eat, bringing the neighbourhood to your door by connecting consumers, restaurants, shops and riders. We are a technology-driven company at the forefront of one of the most rapidly expanding industries in the world: a complex, always-on, three-sided marketplace that impacts millions of people every day.\n\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we're unlocking new possibilities as one global team.\n\nThe Team\n\nBizOps is the team that keeps its finger on the pulse of business performance: continuously, rigorously, and across multiple dimensions at once. We turn raw operational and financial data into actionable intelligence, surfacing what is happening, why it is happening, and what to expect next, for the operators, executives, and functional teams who run the business day to day.\n\nWe are not a reporting function that produces outputs on request. We work continuously, proactively watching, delivering, and questioning whether the signal is real, acting as \"first responders\" to surprising deviations from expectation and using what we learn to drive faster, better decision-making for the business at large.\n\nOur work spans the full stack of analytics: from the warehouse models that make metrics trustworthy, to the monitoring systems that catch problems early, to the reports and dashboards that make performance visible, to the deep-dive investigations that explain what the numbers mean and what we should do about it.\n\nWe anchor our analysis to the right reference points: how performance compares to plan, to prior periods, and to what we'd expect, and we bring causal rigour when the business needs to know whether an action actually worked.\n\nThe culture within the team is informal, fast-paced and entrepreneurial. Given the growth of the business and the level of senior stakeholder exposure, progression in the team can be fast.\n\nThe Role\n\nDeliveroo is hiring a Senior Data Scientist to join BizOps, based in our London HQ (hybrid, minimum three days per week in the office).\n\nThis role is largely project-based: starting from a strategic or performance question, you'll combine data, business context, and structured problem-solving to provide the insights that drive decision-making at a global level with senior stakeholders. You will own delivery end-to-end, from the messy, ambiguous question to a rigorous, trustworthy, and actionable answer.\n\nYou'll be equally comfortable building the systems that make performance visible and going deep on the investigations that explain it. One week you might diagnose why a key market has moved away from plan; the next, identify the drivers behind a change in customer or operational performance; the next, build monitoring that helps teams spot and understand emerging issues earlier.\n\nSuccess in this role requires building effective working relationships across Deliveroo, particularly with international markets, as well as the Data Science, Operations, Commercial, and Finance teams.\n\n&nbsp;\n\nWhat You'll Be Doing\n\n- \nAnswer the questions that matter, continuously. Maintain a rigorous view on business performance: Are we on track against our goals? What's changed? How does this compare with what we expected? What should we expect next? Then go further: Why is it happening, what matters most, and what should we do about it?”\n\n- \nOwn delivery end-to-end. Independently identify, define, and deliver impactful work aligned with business goals, operating with minimal guidance to ship fast, high-quality solutions.\n\n- \nNavigate ambiguity. Deconstruct broad, ambiguous problem spaces into structured analytical roadmaps, and understand how your work intersects with adjacent systems and teams.\n\n- \nBuild for scale, not one-offs. Build the pipelines, models, dashboards, monitoring, and investigative tooling that make performance visible and reliable. Automate wherever possible; redoing analyses by hand is slow and error-prone.\n\n- \nMeasure impact with discipline. Design measurement strategies from simple A/B tests to quasi-experimental designs (synthetic control, difference-in-differences, event studies) when trials aren't feasible, always with conservative, assumption-explicit language.\n\n- \nBe a first responder. Surface deviations before they become escalations, and be just as willing to give the confident \"this is noise, no action needed\" as the alarm.\n\n- \nCommunicate to influence. Translate complex findings into clear, simple, actionable recommendations for both technical and non-technical audiences that shape roadmaps and decisions.\n\n- \nRaise the bar. Contribute to the broader Analytics community, improve shared approaches and best practices, and help build data literacy across the business.\n\nWhat You'll Need to Thrive\n\nOur ideal candidate brings strong expertise in some of these areas and the curiosity to grow in others:\n\n- \nExperience in an analytical or data science role, such as data analytics, data science, forecasting, planning, strategy analytics, or a similar discipline. Experience in logistics, e-commerce, marketplaces, or another fast-moving, customer-focused business is useful but not essential.\n\n- \nProficiency with SQL and a scripting language such as Python or R, alongside experience with BI or visualisation tooling such as Looker, Tableau, or similar.\n\n- \nComfortable using modern AI-assisted tools to work efficiently while maintaining high standards of accuracy and reproducibility.\n\n- \nA pragmatic approach to problem-solving: you ",
    "salary_text": null,
    "key": "greenhouse:deliveroo:8202582",
@@ -516,7 +564,7 @@
    "location": "London, United Kingdom - Deliveroo",
    "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8242432",
    "posted": "2026-09-30",
-   "updated": "2026-11-30",
+   "updated": "2026-12-01",
    "description": "Our Global Structure\n\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.\nThe Data &amp; Science Org\n\nAt Deliveroo we have an outstanding data science organisation, with a mission to enable the highest quality human and machine decision-making. We work throughout the company - in product, business and platform teams - using analysis, experimentation, causal inference and machine learning techniques. We are uniquely placed to use data to help make better decisions and improve data literacy across Deliveroo.\n\nData Scientists at Deliveroo report into our data science management team, and we have a highly active data science community, with guest lecturers, study groups, mentorship programmes, a robust technical review process, and plenty of opportunities to learn new things. Data Scientists can equally progress as technical leads (individual contributors) and as people managers.\n\nOur data scientists come from all kinds of backgrounds but have excellence in common. Many are formally trained in data science, many are not. We celebrate difference and have a dedicated data science diversity committee.\n\nAs an Economist at Deliveroo you will help scale our business and improve the experience for restaurants, riders, and eaters. Using experimental or observational data, you will get to help answer questions like:\n\n- \nWhich markets/cities should we enter next?\n\n- \nHow can we incentivise good rider behaviour?\n\n- \nWhat is the business impact of exclusive deals we have with restaurants?\n\n- \nCan the Delivery food market sustain multiple players?\n\n- \nWhat are the trade-offs we face when choosing between growth and profitability? How should we decide between them?\n\n- \nWhat is the optimum selection and variety of restaurants?\n\n- \nWhat impact do online reviews have?\n\n- \nHow will a change in the user interface affect customer choice behaviour?\n\nThe work you will do will have a direct, measurable impact on the bottom line of the company.\n\nRequirements:\n\n- \nMasters Degree or PhD in Economics or Econometrics (preferred)\n\n- \nAlways curious and willing to learn new skills\n\n- \nA problem solver with a deep analytical mindset\n\n- \nAbility to think creatively and insightfully about business-relevant economic problems\n\n- \nA critical thinker with very strong attention to detail\n\n- \nProficiency with analytical tools like R/Python and familiarity with SQL\n\n- \nIdeally industry experience since the completion of your academic career\n\n- \nExcellent people skills — you’ll be meeting with stakeholders to translate business needs into economic problems\n\nAt Deliveroo these are just some of the tough problems we are solving - and there is no challenge that cannot be yours. The scope for growth and personal impact is enormous.\n\nWhy Deliveroo\nOur mission is to transform the way you shop and eat, bringing the neighbourhood to your door by connecting consumers, restaurants, shops and riders. We are transforming the way the world eats and shops by making access to food and products more convenient and enjoyable. We give people the opportunity to buy what they want, as they want it, when and where they want it.\n\nWe are a technology-driven company at the forefront of the most rapidly expanding industry in the world. We are still a small team, making a very large impact, looking to answer some of the most interesting questions out there. We move fast, value autonomy and ownership, and we are always looking for new ideas.\n\nWorkplace &amp; Benefits\nAt Deliveroo we know that people are the heart of the business and we prioritise their welfare. Benefits differ by country, but we offer many benefits in areas including healthcare, well-being, parental leave, pensions, and generous annual leave allowances, including time off to support a charitable cause of your choice. Benefits are country-specific, please ask your recruiter for more information.\nDiversity, Equity and Inclusion\n\nAt Deliveroo, we know that a great workplace reflects the world around us and that true diversity and inclusion make us stronger, more creative, and better at what we do. We’re committed to fostering an environment where everyone can do their best work and feel they belong.\n\nWe believe in equality of opportunity and welcome candidates from all backgrounds regardless of age, gender, ethnicity, disability, sexual orientation, gender identity, socio-economic background, religion, or belief.\n\nIf you have a disability or long-term health condition and need support to apply for one of our roles, or require any reasonable adjustments during the recruitment process, you’ll have the opportunity to let us know once you’ve submitted your application. We’ll share details on how to request support so we can ensure you have a fair and equitable experience.\n\nIf you’re excited about making a real impact in a fast-moving marketplace and growing your career alongside ambitious, supportive teams, we’d love to hear from you!\n\nPrivacy\n\nDeliveroo will process your personal information in accordance with our&nbsp;Candidate Privacy Policy.\n\nBeware of recruitment scams: DASH Brands will never ask you to pay money or share sensitive financial information during hiring — learn more about DASH Brands' legitimate recruiting process at careersatdoordash.com/recruitment-scam-awareness.",
    "salary_text": null,
    "key": "greenhouse:deliveroo:8242432",
@@ -548,7 +596,7 @@
    "location": "London, United Kingdom",
    "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8220072",
    "posted": "2026-10-01",
-   "updated": "2026-11-30",
+   "updated": "2026-12-01",
    "description": "Our Global Structure\n\nDeliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. Together, we’re unlocking new possibilities as one global team.\nJoin us in our mission to transform the way people shop and eat, where impact, innovation and growth drive everything we do. Our Analytics organisation sits at the heart of Deliveroo powering decision-making across product, commercial and operations through experimentation and causal inference.\n\nWe’re looking for a Senior Data Scientist to join our London team (working hybrid, 3 days in the office). In this role, you’ll enable high-quality human-led decision-making to maximise impact.\n\nWe’re hiring multiple Senior Data Scientists across different areas of the business. Rather than hiring for one fixed team, we use the interview process to understand your strengths, interests and development areas, and then align you to the right scope, remit and team.\n\nAbout Our Analytics Organisation\n\nWe have an outstanding analytics organisation, with a mission to enable the highest quality human and machine decision-making.\n\nOur community is highly active, with guest lectures, study groups, mentorship programmes and a robust technical review process. Data Scientists can progress equally as technical leads or people managers.\n\nOur data scientists come from all kinds of backgrounds but have excellence in common. Many are formally trained in data science, many are not.\n\n&nbsp;\n\nWhat You’ll Be Doing\n\nYou will help answer questions like:\n\n- \nWhich markets/cities should we enter next?\n\n- \nHow can we incentivise good rider behaviour?\n\n- \nWhat is the impact of exclusive deals we have with restaurants?\n\n- \nHow do we optimise our compensation policy to keep our customers happy and ordering with Deliveroo?\n\n- \nWhat are the trade-offs we face when choosing between growth and profitability? How should we decide between them?\n\n- \nHow much should our pricing vary by distance and by market?\n\n- \nWhat is the optimum selection and variety of restaurants in a particular area?\n\n- \nHow do we adapt our consumer app to better suit grocery shoppers?\n\nWhat You’ll Need to Thrive\n\n- \nSignificant experience in Data Science (or similar) roles.\n\n- \nExperience leading both simple and more complex experiment designs, with the ability to proactively unpick insights to steer strategic decision making\n\n- \nGreat communication skills - in person, in writing, in code; to technical and non-technical audiences.\n\n- \nThrough solid analysis, provide clear and actionable recommendations that influence the team's roadmap.\n\n- \nEffective problem-solving, demonstrating an ability to successfully address complex and ambiguous challenges.\n\n- \nAbility to think creatively and insightfully about business problems\n\n- \nProficiency with analytical tools like R/Python and familiarity with SQL. Proficiency with Cursor/AI tools to deliver impactful, high-quality work efficiently is also valued\n\n- \nA pragmatic, flexible approach, where you most care about achieving impact\n\n- \nExcellent people skills — you'll be meeting with a range of both technical and non-technical stakeholders to translate business needs into data science problems\n\n&nbsp;\n\nWhy Join Us?\n\nAt Deliveroo, you’ll do work that matters, solving real-world problems in a three-sided marketplace that’s constantly evolving. We’re food lovers, problem solvers, community builders and more, brought together by a shared drive to make things better. Working here you can expect to:\n\n🔧 Solve meaningful problems at real scale Work on a complex, always-on marketplace that impacts millions every day.\n\n🌱 See your impact, fast Ship, test and improve ideas quickly in a low-hierarchy, high-ownership environment.\n\n🧠 Grow through challenge and ownership Take on big, ambiguous problems and accelerate your career with strong support.\n\n🌎 A culture built for builders High standards, collaboration, flexible working and continuous learning.\n\n​​💰 Share in the success you help create Competitive salary and equity options, so you’re rewarded for the impact you make.\n\n&nbsp;\n\nWe aim to create a fair process that lets your skills shine—our interview typically includes 3-4 stages. Find more about how we hire here.\n\n&nbsp;\nDiversity, Equity and Inclusion\n\nAt Deliveroo, we know that a great workplace reflects the world around us and that true diversity and inclusion make us stronger, more creative, and better at what we do. We’re committed to fostering an environment where everyone can do their best work and feel they belong.\n\nWe believe in equality of opportunity and welcome candidates from all backgrounds regardless of age, gender, ethnicity, disability, sexual orientation, gender identity, socio-economic background, religion, or belief.\n\nIf you have a disability or long-term health condition and need support to apply for one of our roles, or require any reasonable adjustments during the recruitment process, you’ll have the opportunity to let us know once you’ve submitted your application. We’ll share details on how to request support so we can ensure you have a fair and equitable experience.\n\nIf you’re excited about making a real impact in a fast-moving marketplace and growing your career alongside ambitious, supportive teams, we’d love to hear from you!\n\nPrivacy\n\nDeliveroo will process your personal information in accordance with our&nbsp;Candidate Privacy Policy.\n\nBeware of recruitment scams: DASH Brands will never ask you to pay money or share sensitive financial information during hiring — learn more about DASH Brands' legitimate recruiting process at careersatdoordash.com/recruitment-scam-awareness.",
    "salary_text": null,
    "key": "greenhouse:deliveroo:8220072",
@@ -874,22 +922,6 @@
    "key": "ashby:elevenlabs:41b892ba-b530-44cb-9ae1-178908fc324c",
    "is_new": false,
    "first_seen": "2026-10-22"
-  },
-  {
-   "ats": "ashby",
-   "token": "lendable",
-   "id": "475dcdf5-e2b4-4281-87b3-815297417ceb",
-   "company": "lendable",
-   "role": "Analytics Engineer",
-   "location": "London; remote",
-   "url": "https://jobs.ashbyhq.com/Zable/475dcdf5-e2b4-4281-87b3-815297417ceb",
-   "posted": "2026-11-20",
-   "updated": "2026-11-20",
-   "description": "ABOUT ZABLE\n\nZable (formerly Lendable) is on a mission to build the world's best technology to help people get credit and save money.\n\n - Founded in 2014, profitable since 2017, unicorn since 2021\n\n - The number one issuer of new credit cards and loans in the UK\n\n - Backed by Balderton Capital and Ontario Teachers' Pension Plan\n\n - Loved by customers & our team with top reviews on Glassdoor and Trustpilot\n\nZable was founded on the belief that smarter technology is the solution to lower cost, more transparent consumer finance. Our proprietary foundation models analyse thousands of data points in seconds, drawing a more complete picture of individual financial behaviour. This means we can make better risk decisions, widening access and lowering prices.\n\nThe Zable credit card harnesses this technology to deliver better borrowing for three million people. Through our superapp, Zable connects this card to a single platform which makes it effortless to manage credit, get a loan, refinance existing borrowing, switch utilities, get a mobile plan and save more.\n\nZable is now the number one issuer of new credit cards and personal loans in the UK, but we’ve barely got started. Next, we’re taking our approach to some of the biggest markets in the world - the US and Mexico - where hundreds of millions of people are underserved by outdated bank processes.\n\n\n\n\nJOIN US IF YOU WANT TO\n\n - Take ownership across a broad remit - you are trusted to make decisions that drive a material impact on the direction and success of Zable from day one\n\n - Work in small teams of exceptional people - who are relentlessly resourceful to solve problems and find smarter solutions than the status quo\n\n - Build the best technology in-house - using new data sources, machine learning and AI to make machines do the heavy lifting\n\n \n\n\nABOUT THE ROLE\n\nWe're looking for an analytics engineer to contribute to the analytical foundation of the UK Cards team, a growing area of the business.\n\nYou’ll work closely with analysts, product teams, backend engineers, and business stakeholders to improve how data is structured, transformed, and consumed across the company.\n\nThe role is fundamentally about building a strong analytical foundation: making it easier for teams to move from question to insight quickly, while maintaining high standards around data quality, scalability, and maintainability.\n\nYou'll contribute to the modelling layer, help improve how the business work with data, and support the team in keeping our warehouse a reliable, strategic asset for the business.\n\n\n\n\nWHAT YOU'LL BE DOING\n\n - Building and improving the data models that support lending decisions, pricing, portfolio analysis, and investor reporting.\n\n - Championing standards and contributing to the improvement of our analytics engineering culture.\n\n - Supporting and collaborating with analysts at different technical levels,helping translate requirements into robust pipelines\n\n - Helping triage and resolve issues that affect the analytics pipeline or reduce trust in downstream datasets, and contributing ideas to improve the efficiency, reliability, and cost-effectiveness of our transformation pipeline over time.\n   \n   \n\n\nOUR MODERN DATA STACK\n\nYou’ll work with a modern analytics stack centred around SQL, Snowflake, dbt, Fivetran and Claude.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nWe’re looking for someone with solid analytics engineering fundamentals and the ability to apply them pragmatically in a fast-moving environment and explain tradeoffs to stakeholders with varying technical depth.\n\n - Strong DBT and SQL is a must\n\n - Strong data modelling skills and a good understanding of how analytical datasets should be structured for reliability and usability.\n\n - Strong experience with ELT pipelines and transformation at scale, ideally using dbt.\n\n - Experience with Snowflake or another modern cloud data warehouse.\n\n - Proactiveness in raising areas of data workflows that could be improved and suggesting solutions.\n\n - A collaborative working style and clear communication across technical and non-technical stakeholders.\n\n - Comfort using AI tools effectively to move faster, improve quality, and strengthen day-to-day analytical and engineering workflows\n   \n   \n\n\nINTERVIEW PROCESS\n\n 1. 15 minute cognitive assessment\n\n 2. Initial chat\n\n 3. 30 minute chat with hiring manager\n\n 4. 60 minute technical interview\n\n 5. 60 minute culture interview\n    \n    \n\nPlease note that unfortunately we're unable to sponsor for this position\n\n\n\n\nLIFE AT ZABLE\n\n - The opportunity to scale up one of the world’s most successful fintech companies\n\n - Flexible working: flexible approach tailored to each role. Hybrid roles require three days in-office weekly; fully remote roles include regular opportunities for in-person connection through socials and off-sites\n\n - Socials & connection: opportunities and events to come together, socialise, and get to know each other beyond the office walls\n\n - Health coverage: support for your physical and mental wellbeing, including private health cover\n\n - Retirement & savings: long-term financial wellbeing through retirement savings plans\n\n - Employee referral programme: earn a competitive bonus when you refer successful new team members\n\n - Office meals & snacks: enjoy a fully stocked kitchen, plus complimentary lunches prepared by in-house chefs on in-office days at select locations\n\n - Sustainable commuting: cycle-to-work and electric vehicle salary sacrifice schemes available in select locations\n\nPlease note: The availability and details of specific benefits vary by location and role. For more information, please speak to your Talent Partner.\n\nCheck out our Glassdoor Reviews https://www.glassdoor.co.uk/Reviews/Lendable-UK-Reviews-E2982908.htm and blog https://blog.lendable.co.uk/!",
-   "salary_text": null,
-   "key": "ashby:lendable:475dcdf5-e2b4-4281-87b3-815297417ceb",
-   "is_new": false,
-   "first_seen": "2026-11-21"
   },
   {
    "ats": "ashby",
