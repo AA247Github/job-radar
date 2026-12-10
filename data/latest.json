@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:21:00Z",
+ "generated_at": "2026-12-10T21:16:25Z",
  "counts": {
   "matches": 38,
   "new": 0,
@@ -35,7 +35,7 @@
   {
    "ats": "greenhouse",
    "token": "tide",
-   "open_jobs": 89
+   "open_jobs": 90
   },
   {
    "ats": "greenhouse",
@@ -50,7 +50,7 @@
   {
    "ats": "greenhouse",
    "token": "isomorphiclabs",
-   "open_jobs": 41
+   "open_jobs": 42
   },
   {
    "ats": "greenhouse",
@@ -75,7 +75,7 @@
   {
    "ats": "ashby",
    "token": "synthesia",
-   "open_jobs": 21
+   "open_jobs": 19
   },
   {
    "ats": "ashby",
@@ -95,17 +95,17 @@
   {
    "ats": "ashby",
    "token": "oviva",
-   "open_jobs": 28
+   "open_jobs": 30
   },
   {
    "ats": "ashby",
    "token": "multiverse",
-   "open_jobs": 18
+   "open_jobs": 16
   },
   {
    "ats": "ashby",
    "token": "faculty",
-   "open_jobs": 97
+   "open_jobs": 95
   },
   {
    "ats": "ashby",
@@ -120,22 +120,22 @@
   {
    "ats": "lever",
    "token": "veeva",
-   "open_jobs": 882
+   "open_jobs": 875
   },
   {
    "ats": "lever",
    "token": "zopa",
-   "open_jobs": 33
+   "open_jobs": 31
   },
   {
    "ats": "lever_eu",
    "token": "numan",
-   "open_jobs": 9
+   "open_jobs": 11
   },
   {
    "ats": "lever_eu",
    "token": "ivcevidensia",
-   "open_jobs": 591
+   "open_jobs": 601
   }
  ],
  "discovered_tokens": [
@@ -154,7 +154,7 @@
   {
    "ats": "ashby",
    "token": "marshmallow",
-   "open_jobs": 5,
+   "open_jobs": 6,
    "matching": 1
   },
   {
@@ -166,7 +166,7 @@
   {
    "ats": "greenhouse",
    "token": "deliveroo",
-   "open_jobs": 186,
+   "open_jobs": 184,
    "matching": 3
   },
   {
@@ -184,13 +184,13 @@
   {
    "ats": "ashby",
    "token": "elevenlabs",
-   "open_jobs": 87,
+   "open_jobs": 89,
    "matching": 0
   },
   {
    "ats": "ashby",
    "token": "trainline",
-   "open_jobs": 39,
+   "open_jobs": 38,
    "matching": 3
   },
   {
@@ -202,8 +202,8 @@
   {
    "ats": "ashby",
    "token": "teya",
-   "open_jobs": 106,
-   "matching": 1
+   "open_jobs": 108,
+   "matching": 2
   }
  ],
  "failures": [
@@ -378,22 +378,6 @@
    "key": "greenhouse:clearscoretechnologylimited:4962201101",
    "is_new": false,
    "first_seen": "2026-10-09"
-  },
-  {
-   "ats": "lever",
-   "token": "zopa",
-   "id": "9b64ba26-893f-43a1-9a9a-6b683de05993",
-   "company": "zopa",
-   "role": "Senior BI Analyst (Collections & Recoveries)",
-   "location": "London; hybrid",
-   "url": "https://jobs.lever.co/zopa/9b64ba26-893f-43a1-9a9a-6b683de05993",
-   "posted": "2026-09-19",
-   "updated": null,
-   "description": "Our Story\n \nHello there. We’re Zopa.\n \nWe started our journey back in 2005, building the first ever peer-to-peer lending company. Fast forward to 2020 and we launched Zopa Bank. A bank that listens to what our customers don’t like about finance and does the opposite. We’re redefining what it feels like to work in finance. Our vision for a new era of banking puts people front and centre — we’ve built a business that empowers everyone to aim high, every day, to move finance forward. Find out more about our fantastic offerings at Zopa.com! \n \nWe’re incredibly proud of our achievements and none of it would be possible without the amazing team here. It’s not just industry awards we’re winning, we’ve also been named in the top three UK’s Most Loved Workplaces. \n \nIf you embrace unconventional challenges, are unafraid to think differently and are driven to make an outsized impact, you’ll thrive here at Zopa, so join us, and make it count. Want to see us in action? Follow us on Instagram @zopalife\n\n\nWe are hiring a Senior BI Analyst to join our Collections & Recoveries team. \nThis role is ideal for technically strong, curious analysts who enjoy using data, reporting and automation to solve meaningful business problems. You will improve access to insight, reduce manual processes and build scalable data solutions that support better decisions across the bank. \n\nYou’ll have the opportunity to help shape the team’s priorities, explore new ideas and build solutions that make a difference for our customers and colleagues. \nThe opportunity \nIn this role, you’ll work across BI, analytics and data modelling, building trusted data solutions that help teams understand performance and make better decisions. You’ll use SQL and tools such as dbt to transform and model data, define clear, consistent metrics and create self-serve reporting. Working closely with Analytics Engineering and stakeholders across the business, you’ll help make data accessible and reliable, enabling teams to identify opportunities and solve problems at scale. \nYou’ll join at a stage where there is an opportunity to explore the problem space and help shape the roadmap. You’ll identify opportunities, tackle priority problems and help decide where data and analytics can have the greatest impact.\nThis is a hands-on role, with scope to build and test ideas yourself while developing your influence with stakeholders. You’ll also have the opportunity to explore how automation and AI tools could improve the way the team works and support better decisions.\nCollections & Recoveries \nHelping to deliver better outcomes for customers in financial difficulty through high-quality MI, operational performance insight and process efficiency. You will partner closely with Collections, Operations and Credit Strategy stakeholders to understand performance, improve reporting and support data-led decision making. \n\n\nA day in the life \n- \nDesign, build and maintain dashboards using Tableau or similar BI tools\n\n- \nUse SQL to explore data, build structured datasets and deliver repeatable analysis\n\n- Build and maintain data models and transformations, using tools such as dbt, to make data reliable and accessible for reporting and analysis\n\n- \nPartner with stakeholders to understand business problems and turn them into practical analytical solutions\n\n- \nDefine, document and maintain clear, trusted metrics\n\n- \nDeliver recurring MI and self-serve reporting that supports operational and risk decision making\n\n- \nWork with Analytics Engineering to design and improve core data models, including modernising stored-procedure logic into maintainable transformations  \n\n- \nImprove data quality, reporting standards and the usability of analytics products\n\n- Identify opportunities to reduce manual work and explore how automation and AI tools could improve processes and decision making\n\n- \nShare knowledge and help others in the team adopt and develop effective approaches\n\n- \nSupport performance monitoring across Collections & Recoveries\n\nAbout you \n- \nExperience in a BI, analytics or reporting role, with a track record of creating reliable production datasets, scalable reporting and self-serve insight\n\n- \nStrong SQL skills and confidence working with large, complex datasets\n\n- \nExperience with a BI tool such as Tableau, Looker or Power BI\n\n- \nExperience with data modelling or dbt, including building robust pipelines and maintaining clear documentation would be nice to have \n\n- \nStrong analytical judgement, attention to detail and focus on data accuracy\n\n- \nAbility to take ambiguous business needs, work productively with technical and non-technical stakeholders, and turn them into practical data products\n\n- \nCommunicate clearly, constructively challenge and explain complex data concepts to non-technical stakeholders\n\n- \nAn organised, curious and proactive approach to problem solving and managing priorities.\n\n- \nComfort working through ambiguity, asking questions and using your judgement to help shape the way forward\n\n- \nEnjoy taking ownership of your work, collaborating with others and sharing knowledge\n\n- \nPython experience would be beneficial but is not essential\n\nHelpful experience \n\n- Experience in Collections & Recoveries or a related financial services environment\n\n- Experience using automation or AI tools to improve analytical workflows or solve business problems",
-   "salary_text": null,
-   "key": "lever:zopa:9b64ba26-893f-43a1-9a9a-6b683de05993",
-   "is_new": false,
-   "first_seen": "2026-10-12"
   },
   {
    "ats": "ashby",
@@ -824,6 +808,22 @@
    "description": "WHY FACULTY? \n\n\nFor the last 12 years, we have deployed AI in mission critical settings where failure is not an option, and helped leading AI labs – including OpenAI, Anthropic and Google Deepmind – to make sure their large language models are safe.\n\nIn 2026, Faculty became Accenture’s specialist AI business so we can deliver reinvention at scale. What didn’t change is how we work. We have kept our own name, our own team and our own technical standards.\n\nOur mission has always remained the same too: to lead the safe widespread use of AI.\n\nJoin our team as we enter the next phase of growth globally. We’re looking for deep thinkers who apply a scientific mindset and technical rigour.\n\n\nABOUT THE TEAM\n\nIn our Professional and Financial Services Business unit, we bring everything we have learned in more than a decade of Applied AI, and use it to help our clients navigate a rapidly changing landscape.\n\nWe develop and embed AI solutions which help financial institutions become more efficient, enhance customer experience, and find the commercial upside in uncertain markets. Within the constraints of a highly regulated industry, we see so much opportunity for impactful innovation and are proud to set the gold-standard for marrying technical excellence with safe deployment.\n\n\n\n\n\n\nABOUT THE ROLE\n\nJoin us as a Data Engineer to build the large-scale, high-throughput data systems that sit underneath our most impactful AI work in professional & financial services.\n\nYou will own the design and delivery of distributed pipelines that ingest, transform and curate vast volumes of data into high-quality, ML-ready datasets. Working within the governance, security and compliance constraints of major institutions, you'll make sure that data moves at scale, reliably and responsibly, from raw source to production-grade asset.\n\nThis role suits an engineer who can take a loosely defined data problem, scope it, and own its delivery end to end, while raising the bar for how Faculty does data engineering at scale.\n\n\n\n\nWHAT YOU'LL BE DOING\n\n - Designing, building and operating distributed data pipelines that process terabyte-to-petabyte scale data with high throughput and reliability.\n\n - Running large-scale data transformations using Apache Spark and related open-source frameworks (e.g., Ray, Dask), and tuning them for performance and cost.\n\n - Turning raw, messy and heterogeneous data, including text and documents, into clean, deduplicated, well-structured datasets ready for advanced ML and AI workloads.\n\n - Building data quality, validation and filtering into every stage of the pipeline, so downstream teams can trust what they consume.\n\n - Implementing dataset versioning, lineage and provenance tracking, so every dataset is reproducible and auditable.\n\n - Embedding enterprise data governance from day one: access controls, PII handling, data classification, retention and residency, in line with client and regulatory requirements.\n\n - Working closely with ML engineers, data scientists and client data teams to scope requirements, make architectural decisions and deliver to agreed timelines.\n\n - Creating reusable tooling and patterns that accelerate how Faculty delivers large-scale data engineering across clients.\n\n\n\n\n\n\n\n\n\nWHO WE'RE LOOKING FOR\n\n - You have built and operated large-scale data pipelines in production, and you care about throughput, reliability and cost at scale.\n\n - You have deep, hands-on experience with Apache Spark (PySpark or Scala), and you know how to debug and optimise jobs on large distributed clusters (e.g., partitioning, skew, shuffles, memory).\n\n - You design pipelines around how data is consumed: structuring, partitioning and sharding outputs so many distributed consumers can read in parallel, on demand, at full throughput.\n\n - You plan before you build: you size data volumes, weigh design options (e.g., data layout, transformation dependencies, failure handling), and clearly articulate the trade-offs and assumptions to engineers and non-technical stakeholders.\n\n - You possess strong Python and SQL skills (including turning exploratory data science code into production pipelines) and solid experience in software engineering best practices, including testing, CI/CD and code review.\n\n - You bring hands-on experience with at least one major cloud platform (e.g., AWS, Azure, GCP) and production Spark experience on a managed or self-run platform such as Databricks or EMR.\n\n - You understand modern storage formats and table layers (e.g., Parquet, Delta Lake, Iceberg) and orchestration tools such as Airflow or Dagster.\n\n - You've worked in enterprise or regulated environments, and you are comfortable with data governance, lineage, security and privacy requirements.\n\n - You're an excellent communicator, able to work with technical teams and build trust with non-technical stakeholders.\n\n\n\nNice to have\n\n - Experience preparing large datasets for training or evaluating ML models, including deduplication, filtering and quality scoring.\n\n - An understanding of how ML teams consume large datasets downstream (e.g., tokenisation, sharding, streaming data loaders), and how that shapes upstream pipeline design.\n\n - Experience processing large volumes of unstructured data such as documents, PDFs or free text.\n\n - Experience with SQL transformation frameworks such as dbt, including testing, documentation and lineage of data models.\n\n - Experience in financial services, insurance or professional services.\n\n\n\n\n\nOUR INTERVIEW PROCESS\n\n 1. Talent Team Screen (30 minutes)\n\n 2. Pair Programming Interview (90 minutes)\n\n 3. System Design Interview (90 minutes)\n\n 4. Commercial Interview (60 minutes)\n\n\n\n\nOUR RECRUITMENT ETHOS\n\n\n\n\nWe aim to grow the best team - not the most similar one. We know that diversity of individuals fosters diversity of thought, and that strengthens our principle of seeking truth. And we know from experience that diverse teams deliver better work, relevant to the world in which we live. We’re unit",
    "salary_text": null,
    "key": "ashby:faculty:3e259132-15f7-42fe-857f-ed1c13ebd009",
+   "is_new": false,
+   "first_seen": "2026-12-07"
+  },
+  {
+   "ats": "ashby",
+   "token": "teya",
+   "id": "bdb48226-4574-4208-97ac-9e0185dd2ec2",
+   "company": "teya",
+   "role": "Data Analyst - Treasury",
+   "location": "London; remote",
+   "url": "https://jobs.ashbyhq.com/teya/bdb48226-4574-4208-97ac-9e0185dd2ec2",
+   "posted": "2026-12-09",
+   "updated": "2026-12-09",
+   "description": "Hello. We’re Teya.\n\nTeya was founded on a simple belief: local businesses deserve better.\n\nThey are the cafés, restaurants, salons, shops and entrepreneurs that bring character to our high streets, create jobs and keep communities moving. Yet for too long, financial services has made life harder for them - with clunky tools, poor support and complexity that gets in the way of running a business.\n\nTeya exists to change that.\n\nWe’re building a financial platform for local businesses across Europe - one built around simple tools, thoughtful design and real human support. Our Members rely on us to help them run their business with confidence, and that responsibility shapes the way we work.\n\nWe move fast. We care about quality. We stay close to the detail. And we believe great performance and genuine hospitality should go hand in hand.\n\nIf you want to build meaningful products, solve real problems and make a genuine difference for local businesses, we’d love to hear from you\n\n\n\n\nTHE ROLE\n\nTeya is strengthening the data analytics capability of its Treasury team as its funding and Asset and Liability Management (ALM) become more complex across products, jurisdictions and regulatory environments.\n\nAs a Data Analyst supporting Treasury, you'll own the data, pipelines, dashboards and model builds behind the metrics used to manage liquidity, FX risk and investments, while Treasury owns the definitions and assumptions.\n\nIn 2027, you'll help move existing analysis onto governed, standardised dashboards, and build new ALM metrics and behavioural models. The focus is Teya Iceland, with some work for Teya Solutions. These metrics go to ALCO, the Board and, at times, the regulator, so strong controls and documentation are essential.\n\nThis is a business-facing role, working with the wider Data team, Finance, Product, Engineering, Risk and Compliance. You'll also use AI models and workflow automation to modernise reporting, identify emerging issues and reduce manual effort, with robust validation and human oversight.\n\n\n\nWHAT YOU'LL DO\n\n - Develop Treasury data and reporting: Map relevant data sources and use tools such as Snowflake to build repeatable datasets for key risk indicators (KRIs) across all Treasury risk categories, including deposits, loans, settlement flows, cash and treasury positions.\n\n - Build and govern ALM metrics: Bring metrics such as LCR, currency imbalances, liquidity gap, funding concentration and IRRBB (EVE/NII) up to a governed standard suitable for ALCO, Board and regulatory reporting.\n\n - Develop behavioural models: Build models for non-maturing deposits and loan prepayments, ready for independent validation.\n\n - Partner with risk stakeholders: Work with risk owners across the business to understand their priorities and turn their needs into practical analytical solutions.\n\n - Analyse and monitor Treasury/ALM indicators: Use SQL and Python to investigate trends, test assumptions and identify anomalies, helping Treasury interpret findings and decide where action is needed.\n\n - Support KRI and EWI definitions and thresholds: Validate and document indicator definitions with Treasury, assess data quality and analyse performance to inform threshold calibration.\n\n - Build dashboards and management reporting: Develop clear, accessible dashboards in Tableau, Power BI or similar for daily and monthly reporting.\n\n - Improve data quality and governance: Document data sources, definitions, lineage, refresh frequencies, validation checks and limitations so reporting is consistent and reliable.\n\n - Drive continuous improvement: Identify opportunities to simplify reporting and improve analytical processes.\n\n\n\nWHAT YOU'LL BRING\n\n - Experience in data analytics, analytics engineering, risk analytics or a similar analytical role, ideally in banking, payments or another regulated financial business.\n\n - Advanced SQL and data modelling skills, and Python for statistical analysis (e.g. time series, regression, survival analysis).\n\n - Experience building production dashboards and management reports using Tableau, Power BI or similar visualisation tools.\n\n - Experience reconciling data from multiple sources and improving the reliability and usability of analytical outputs.\n\n - The ability to own regulated metrics end to end and work largely independently alongside Treasury.\n\n - Strong business partnering skills, with the ability to translate non-technical stakeholders' needs into meaningful analysis and reporting.\n\n - Strong analytical judgement, with the ability to challenge assumptions, investigate unexpected results, assess data quality and communicate clearly what the data does and does not show.\n\n - Hands-on curiosity about current AI models, with the ability to build and improve automated workflows for data gathering, analysis and reporting.\n\n - A structured, pragmatic approach to problem-solving, with the confidence to work through ambiguity and take ownership.\n\n\n\nUSEFUL, BUT NOT ESSENTIAL\n\n - Knowledge of Treasury and ALM metrics such as LCR, NSFR, FX position and IRRBB.\n\n - Hands-on behavioural modelling experience, such as non-maturing deposit or prepayment models, or credit models using similar methods.\n\n - Experience within a Treasury, Finance or Risk team.\n\n - Experience working with Snowflake or another cloud data warehouse.\n\n - Familiarity with data pipelines, APIs, workflow orchestration or system integrations.\n\n - Experience with anomaly detection, forecasting or early-warning indicators.\n\n - Experience using external regulatory, market or threat intelligence to support Treasury monitoring.\n\n - Familiarity with AI agents, large language models (LLMs) or AI-enabled workflow automation tools.\n\n\n\nWHAT SUCCESS LOOKS LIKE\n\n - Trusted data source: KRI and ALM datasets are accurate, consistent, well-documented and refreshed at the required frequency.\n\n - Governed ALM reporting: Metrics presented to ALCO, the Board and the regulator are controlled, documented and reliable.\n\n - Effective busine",
+   "salary_text": null,
+   "key": "ashby:teya:bdb48226-4574-4208-97ac-9e0185dd2ec2",
    "is_new": false,
    "first_seen": "2026-12-07"
   }
