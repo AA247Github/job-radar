@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:20:08Z",
+ "generated_at": "2026-12-12T21:00:33Z",
  "counts": {
   "matches": 38,
   "new": 0,
@@ -20,7 +20,7 @@
   {
    "ats": "greenhouse",
    "token": "monzo",
-   "open_jobs": 66
+   "open_jobs": 65
   },
   {
    "ats": "greenhouse",
@@ -125,7 +125,7 @@
   {
    "ats": "lever",
    "token": "zopa",
-   "open_jobs": 30
+   "open_jobs": 31
   },
   {
    "ats": "lever_eu",
@@ -166,7 +166,7 @@
   {
    "ats": "greenhouse",
    "token": "deliveroo",
-   "open_jobs": 185,
+   "open_jobs": 186,
    "matching": 3
   },
   {
@@ -184,7 +184,7 @@
   {
    "ats": "ashby",
    "token": "elevenlabs",
-   "open_jobs": 85,
+   "open_jobs": 84,
    "matching": 0
   },
   {
