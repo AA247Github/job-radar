@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:00:33Z",
+ "generated_at": "2026-12-13T20:16:47Z",
  "counts": {
   "matches": 38,
   "new": 0,
@@ -184,7 +184,7 @@
   {
    "ats": "ashby",
    "token": "elevenlabs",
-   "open_jobs": 84,
+   "open_jobs": 83,
    "matching": 0
   },
   {
@@ -202,7 +202,7 @@
   {
    "ats": "ashby",
    "token": "teya",
-   "open_jobs": 107,
+   "open_jobs": 106,
    "matching": 2
   }
  ],
