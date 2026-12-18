@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T11:53:43Z",
+ "generated_at": "2026-12-18T11:35:32Z",
  "counts": {
-  "matches": 40,
-  "new": 0,
+  "matches": 39,
+  "new": 1,
   "boards_ok": 26,
   "boards_failed": 2
  },
@@ -10,17 +10,17 @@
   {
    "ats": "greenhouse",
    "token": "swordhealth",
-   "open_jobs": 22
+   "open_jobs": 20
   },
   {
    "ats": "greenhouse",
    "token": "prolific",
-   "open_jobs": 35
+   "open_jobs": 36
   },
   {
    "ats": "greenhouse",
    "token": "monzo",
-   "open_jobs": 61
+   "open_jobs": 63
   },
   {
    "ats": "greenhouse",
@@ -35,7 +35,7 @@
   {
    "ats": "greenhouse",
    "token": "tide",
-   "open_jobs": 89
+   "open_jobs": 91
   },
   {
    "ats": "greenhouse",
@@ -55,7 +55,7 @@
   {
    "ats": "greenhouse",
    "token": "clearscoretechnologylimited",
-   "open_jobs": 13
+   "open_jobs": 11
   },
   {
    "ats": "ashby",
@@ -75,12 +75,12 @@
   {
    "ats": "ashby",
    "token": "synthesia",
-   "open_jobs": 16
+   "open_jobs": 12
   },
   {
    "ats": "ashby",
    "token": "photoroom",
-   "open_jobs": 8
+   "open_jobs": 7
   },
   {
    "ats": "ashby",
@@ -90,7 +90,7 @@
   {
    "ats": "ashby",
    "token": "paddle",
-   "open_jobs": 10
+   "open_jobs": 9
   },
   {
    "ats": "ashby",
@@ -100,12 +100,12 @@
   {
    "ats": "ashby",
    "token": "multiverse",
-   "open_jobs": 17
+   "open_jobs": 15
   },
   {
    "ats": "ashby",
    "token": "faculty",
-   "open_jobs": 104
+   "open_jobs": 103
   },
   {
    "ats": "ashby",
@@ -115,12 +115,12 @@
   {
    "ats": "lever",
    "token": "palantir",
-   "open_jobs": 312
+   "open_jobs": 314
   },
   {
    "ats": "lever",
    "token": "veeva",
-   "open_jobs": 871
+   "open_jobs": 870
   },
   {
    "ats": "lever",
@@ -135,7 +135,7 @@
   {
    "ats": "lever_eu",
    "token": "ivcevidensia",
-   "open_jobs": 607
+   "open_jobs": 609
   }
  ],
  "discovered_tokens": [
@@ -166,13 +166,13 @@
   {
    "ats": "greenhouse",
    "token": "deliveroo",
-   "open_jobs": 188,
+   "open_jobs": 189,
    "matching": 4
   },
   {
    "ats": "ashby",
    "token": "birdie",
-   "open_jobs": 3,
+   "open_jobs": 2,
    "matching": 0
   },
   {
@@ -196,7 +196,7 @@
   {
    "ats": "ashby",
    "token": "teya",
-   "open_jobs": 103,
+   "open_jobs": 99,
    "matching": 1
   }
  ],
@@ -215,6 +215,22 @@
  "jobs": [
   {
    "ats": "greenhouse",
+   "token": "prolific",
+   "id": "5083180101",
+   "company": "Prolific ",
+   "role": "Senior Data Scientist",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.eu.greenhouse.io/prolific/jobs/5083180101",
+   "posted": "2026-12-17",
+   "updated": "2026-12-17",
+   "description": "Senior Data Scientist&nbsp;\n\nProlific is not just another player in the AI space – we are the architects of the human data infrastructure that's reshaping the landscape of AI development. In a world where foundational AI technologies are increasingly commoditised, it's the quality and diversity of human-generated data that truly differentiates products and models.\n\n&nbsp;\n\nThe Role\n\nWe’re looking for a Senior Product Data Scientist to join one of our product teams. You’ll use data, experimentation and product judgement to help the team understand what’s working, decide where to focus, and measure the impact of what it ships.&nbsp;This is a role for someone who enjoys ambiguity. Problems aren’t always neatly defined, and you’ll have real influence over how they get framed, measured and prioritised.&nbsp;This is a product data science role, not a machine learning role. You’ll focus on causal inference, experimentation and analytics rather than building ML models.\n\n&nbsp;\n\nWhat you’ll be doing\n\n- Define the metrics that capture success for your product area, and work with PMs to turn them into KRs\n\n- Design, run and interpret A/B tests and other experiments\n\n- Apply quasi-experimental methods (e.g. diff-in-diff, propensity score matching) where randomisation isn’t possible\n\n- Carry out analysis that answers open-ended product questions and turns findings into clear recommendations\n\n- Build dashboards that let the team track its own progress\n\n- Take an active role in planning, bringing product and business thinking as well as data\n\n&nbsp;\n\nWhat you’ll bring\n\n- Strong SQL and strong Python for data wrangling, analysis and visualisation\n\n- Experience designing and running A/B tests in practice, including the trade-offs and complications that come up outside the textbook\n\n- Familiarity with quasi-experimental methods (e.g. diff-in-diff, propensity score matching) for cases where randomisation isn’t possible\n\n- Strong data visualisation skills and the ability to communicate findings to non-technical audiences\n\n- Experience working with business stakeholders in ambiguous environments, where the problem isn’t yet well defined\n\n&nbsp;\n\nWhy Prolific is a great place to work\n\nWe've built a unique platform that connects researchers and companies with a global pool of participants, enabling the collection of high-quality, ethically sourced human behavioural data and feedback. This data is the cornerstone of developing more accurate, nuanced, and aligned AI systems.\n\nWe believe that the next leap in AI capabilities won't come solely from scaling existing models, but from integrating diverse human perspectives and behaviours into AI development. By providing this crucial human data infrastructure, Prolific is positioning itself at the forefront of the next wave of AI innovation – one that reflects the breadth and the best of humanity.\n\nWorking for us will place you at the forefront of AI innovation, providing access to our unique human data platform and opportunities for groundbreaking research. Join us to enjoy a competitive salary, benefits, and remote working within our impactful, mission-driven culture.\n\n&nbsp;\n\nLinks to more information on Prolific\n\nBenefits&nbsp;\n\nExternal Handbook&nbsp;\n\nWebsite&nbsp;\n\nYoutube&nbsp;\n\n&nbsp;\n\nPrivacy Statement\n\nBy submitting your application, you agree that Prolific may collect your personal data for recruiting and global organisation planning. Prolific's&nbsp;Candidate Privacy Notice&nbsp;explains what personal information Prolific may process, where Prolific may process your personal information, its purposes for processing your personal information, and the rights you can exercise over Prolific use of your personal information.",
+   "salary_text": null,
+   "key": "greenhouse:prolific:5083180101",
+   "is_new": true,
+   "first_seen": "2026-12-18"
+  },
+  {
+   "ats": "greenhouse",
    "token": "monzo",
    "id": "6180814",
    "company": "Monzo",
@@ -222,7 +238,7 @@
    "location": "Cardiff, London or Remote (UK)",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/6180814",
    "posted": "2024-08-15",
-   "updated": "2026-12-14",
+   "updated": "2026-12-17",
    "description": "🚀 We’re on a mission to make money work for everyone.\n\nWe’re waving goodbye to the complicated and confusing ways of traditional banking.\n\nAfter starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp;personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and&nbsp;combine their pensions with us.&nbsp;\n\nWith our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!\n\nWe’re not only about selling products - we want to solve problems and change lives through Monzo.\n\n&nbsp;\n📍London | UK remote | 💰 £80,000 to £95,000 + Incentive Awards tied to your performance + Benefits | Hear from the team\n\nAbout our Data Science Team:\n\nWe're looking for a Senior Product Data Scientist excited to help build the bank of the future. You'll have the opportunity to super charge our user engagement in 2025 and help us to build a bank that customers truly love.\n\nAt Monzo, we're building a bank that is fair, transparent and a delight to use. We’re growing extremely fast and have over 11 million customers in the UK. We’ve built a product that people love and more than 80% of our growth comes from word of mouth and referrals.\n\nEnable Monzo to Make Better Decisions, Faster\n\nWe have a strong culture of data-driven decision making across the whole company. And we're great believers in powerful, real-time analytics and empowerment of the wider business. All our data lives in one place and is super easy to use. 90% of day-to-day data-driven decisions are covered by self-serve analytics through Looker which gives data scientists the head space to focus on more impactful business questions and analyses.\n\nHow we hire\n\nWe are excited to be expanding and are hiring for multiple roles across our Data Science teams! Whether your interests lie in Borrowing, Growth, Payments, Fincrime, Wealth, or Core, we are looking for talented individuals with a versatile skill set to contribute across our squads. While we allocate teams after the interview process, we aim to match your skills and aspirations with the most suitable role. Throughout the process, you will meet team members from across our Data Science collectives, who will guide you through the opportunities available. Join us and be part of shaping our future!\n\nWhat you’ll be working on&nbsp;\n\nWe work in cross-functional squads where every data scientist is a member of a central data discipline and fully embedded into 1 product squad alongside engineers, designers, marketers, product managers etc.\n\nYour day-to-day&nbsp;&nbsp;&nbsp;\n\n- Applying your expertise in quantitative analysis, data mining, and the presentation of data to see beyond the numbers and understand how our users interact with our products and how those insights can inform our product strategy\n\n- Guide and enable product teams to measure things that matter; initiate or help run A/B experiments to keep improving everything we do\n\n- Drive together with the finance team a unified company-wide understanding of the lifetime value of our users and how different product features are impacting user profitability\n\n- Liaise with engineers to keep making sure we collect the right data to produce relevant business insights\n\nYou should apply if:\n\nWhat we’re doing here at Monzo excites you!\n\n- You're impact driven and eager to have a real positive impact on the company, product, users and very importantly your colleagues as well\n\n- You're commercially minded and can put numbers into business perspective\n\n- You’re as comfortable getting hands-on as taking a step back and thinking strategically\n\n- You have a self-starter mindset; you proactively identify issues and opportunities and tackle them without being told to do so\n\n- You're a team player whom your colleagues can rely on\n\n- You have solid grounding in SQL and preferably Python\n\n- You have experience in conducting large scale A/B experiments\n\nThe Interview Process:\n\nOur interview process involves three main stages:&nbsp;\n\n- Recruiter Call\n\n- Initial Call&nbsp;\n\n- Technical Interview\n\n- Final Interview including a case study and collaboration interview&nbsp;\n\nOur average process takes around 2-3 weeks but we will always work around your availability.&nbsp;\n\nYou will have the chance to speak to our recruitment team at various points during your process.\n\nWhat’s in it for you:\n\n💰 £80,000 to £95,000 + Incentive Awards tied to your performance + Benefits\n\n✈️ We can help you relocate to the UK&nbsp;\n\n✅ We can sponsor visas&nbsp;\n\n📍This role can be based in our London office, but we're open to distributed working within the UK (with ad hoc meetings in London).\n\n⏰ We offer flexible working hours and trust you to work enough hours to do your job well, at times that suit you and your team.\n\n📚Learning budget of £1,000 a year for books, training courses and conferences\n\n➕And much more, see our full list of benefits here\n\nIf you prefer to work part-time, we'll make this happen whenever we can - whether this is to help you meet other commitments or strike a great work-life balance.\n\n&nbsp;\n\n#LI-NB2 #LI-Remote\n\nEqual opportunities for everyone\n\nDiversity and inclusion are a priority for us and we’re making sure we have lots of support for all of our people to grow at Monzo. At Monzo, we’re embracing diversity by fostering an inclusive environment for all people to do the best work of their lives with us. This is integral to our mission of making money work for everyone. You can read more in our blog, 2026 Diversity and Inclusion Report and 2025 Gender Pay Gap Report.\n\nWe’re an equal opportunity employer. All applicants will be considered for employment without attention to age, ethnicity, religion, sex, sexual orientation",
    "salary_text": null,
    "key": "greenhouse:monzo:6180814",
@@ -238,7 +254,7 @@
    "location": "Cardiff, London or Remote (UK)",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/6369658",
    "posted": "2024-11-04",
-   "updated": "2026-12-14",
+   "updated": "2026-12-17",
    "description": "🚀 We’re on a mission to make money work for everyone.\n\nWe’re waving goodbye to the complicated and confusing ways of traditional banking.\n\nAfter starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp;personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and&nbsp;combine their pensions with us.&nbsp;\n\nWith our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!\n\nWe’re not only about selling products - we want to solve problems and change lives through Monzo.\n\n&nbsp;\n📍London or Barcelona | UK remote | 💰 £95,000 to £130,000 + Incentive Awards tied to your performance + Benefits| Technology - Data &nbsp;\n\nAbout our Data Science Teams:\n\nWe're looking for a Lead Data Scientist excited to help build the bank of the future. You'll have the opportunity to super charge our user engagement in 2026 and help us to build a bank that customers truly love.\n\nAt Monzo, we're building a bank that is fair, transparent and a delight to use. We’re growing extremely fast and have over 11 million customers in the UK. We’ve built a product that people love and more than 80% of our growth comes from word of mouth and referrals.\n\nEnable Monzo to Make Better Decisions, Faster\n\nWe have a strong culture of data-driven decision making across the whole company. And we're great believers in powerful, real-time analytics and empowerment of the wider business. All our data lives in one place and is super easy to use. 90% of day-to-day data-driven decisions are covered by self-serve analytics through Looker which gives data scientists the head space to focus on more impactful business questions and analyses.\n\nHow we hire\n\nWe are excited to be expanding and are hiring for multiple roles across our Data Science teams! Whether your interests lie in Borrowing, Growth, Payments, Fincrime, Wealth, or Core, we are looking for talented individuals with a versatile skill set to contribute across our squads. While we allocate teams after the interview process, we aim to match your skills and aspirations with the most suitable role. Throughout the process, you will meet team members from across our Data Science collectives, who will guide you through the opportunities available. Join us and be part of shaping our future!\n\nWhat you’ll be working on:\n\n- Lead the data strategy and continue to evolve Monzo for our customers to make it magically simple to manage money day-to-day\n\n- Develop and execute best practices for experimentation enabling our team to make data informed decisions\n\n- Collaboratively set standards and work with data across Monzo, fostering knowledge sharing and continuously improving data practices.\n\n- Work closely with leaders in product, engineering, design and research to build and iterate on product ideas&nbsp;\n\nYou should apply if:\n\n- You enjoy working with cross functional fast moving teams\n\n- You are able to think strategically about commercial products and how decisions using data can unlock more value for our customers\n\n- You are excited about mentoring other data scientists and analytics engineers&nbsp;\n\n- You are excited by experimentation and utilising new data techniques to solve challenging problems&nbsp;\n\n- You want to understand the nuances of our data and are excited about laying the key foundational knowledge for our new products and features\n\n- You are opinionated about how to think about measuring success and are willing to challenge the status quo\n\nThe interview process:\n\nOur interview process involves:&nbsp;\n\n- Recruiter Call\n\n- Initial Call&nbsp;\n\n- Technical assessment\n\n- Final Interviews\n\n- Business Fit/Collaboration\n\n- Case Study\n\n- Technical Interview\n\nOur average process takes around 2-3 weeks but we will always work around your availability. You will have the chance to speak to our recruitment team at various points during your process.\n\nOne of our recruiters has written a blog on the process, for extra details, hints and tips please see Data Hiring at Monzo\n\nWhat’s in it for you:\n\n💰 £95,000 to £130,000 + Incentive Awards tied to your performance + Benefits\n\n✈️ We can help you relocate to the UK or Spain\n\n✅ We can sponsor visas&nbsp;\n\n📍This role can be based in our London or Barcelona offices, but we're also open to distributed working within the UK (with ad hoc meetings in London).\n\n⏰ We offer flexible working hours and trust you to work enough hours to do your job well, at times that suit you and your team.\n\n📚Learning budget of £1,000 a year for books, training courses and conferences\n\n➕And much more, see our full list of benefits here\n\nIf you prefer to work part-time, we'll make this happen whenever we can - whether this is to help you meet other commitments or strike a great work-life balance.\n\n&nbsp;\n\n&nbsp;\n\n#LI-NB2 #LI-Remote\n\nEqual opportunities for everyone\n\nDiversity and inclusion are a priority for us and we’re making sure we have lots of support for all of our people to grow at Monzo. At Monzo, we’re embracing diversity by fostering an inclusive environment for all people to do the best work of their lives with us. This is integral to our mission of making money work for everyone. You can read more in our blog, 2026 Diversity and Inclusion Report and 2025 Gender Pay Gap Report.\n\nWe’re an equal opportunity employer. All applicants will be considered for employment without attention to age, ethnicity, religion, sex, sexual orientation, gender identity, family or parental status, national origin, or veteran, neurodiversity or disability status.\n\nIf you have a preferred name, please use it to apply. We don't need full or birth names at application stage.",
    "salary_text": null,
    "key": "greenhouse:monzo:6369658",
@@ -359,22 +375,6 @@
   },
   {
    "ats": "greenhouse",
-   "token": "clearscoretechnologylimited",
-   "id": "4962201101",
-   "company": "ClearScore Technology Limited",
-   "role": "Senior Data Scientist - Full Stack ",
-   "location": "London, England, United Kingdom",
-   "url": "https://job-boards.eu.greenhouse.io/clearscoretechnologylimited/jobs/4962201101",
-   "posted": "2026-08-27",
-   "updated": "2026-09-29",
-   "description": "Senior Data Scientist - Full Stack\n\nPlease note visa sponsorship is not currently available for this position. \n\nWe are looking for a Senior Full Stack Data Scientist to join our Data &amp; Analytics team at ClearScore. Data Scientists play a key role in our business, driving strategy and decision-making at all levels, which ultimately benefits our users, partners, and other teams across the organisation. We are seeking a proactive, outcomes-oriented individual, ready to take on broad ownership of a range of initiatives, to join our growing Global Targeting team. Working to enhance the ClearScore user experience through improved dynamic content targeting and prioritisation, you will take end-to-end ownership of data science and machine learning solutions across a variety of use cases, business areas, and markets. You’ll bring the knowledge and expertise required to evaluate transformative new approaches in machine learning and AI against our current implementations, applying your judgement and craft to incorporate these where they can add real value. Your contributions will directly support the Global Targeting mission, enabling the organisation to realise its overall strategy and goals.\n\nClearScore is both a free credit score and report service and the UK's leading consumer credit marketplace. ClearScore has an amazing analytical community which includes Data Analysts, Scientists and Engineers. The community works collaboratively, sharing knowledge, tools, and best practice, to ensure a landscape in which team members can develop their full potential and deliver maximum positive business impact.\n\nWhat you’ll be doing\n\n- Leading the end-to-end development of data science and machine learning solutions - from business concept through to impact evaluation - to enable a better user experience through data-driven Targeting\n\n- Working closely with cross-functional stakeholders to shape how Data Science and the broader Targeting initiative can effectively support business needs to drive maximum impact\n\n- Keeping our modelling practice at the cutting-edge: building a deep understanding of new developments in ML and AI, like Foundation Models, testing these rigorously against our production systems, and leading our adoption of those that prove their value to drive better outcomes for our users and business\n\n- Helping to set the quality bar for what we put into production: scrutinising data, features and model behaviour, and surfacing problems in our data and processes before they reach our users\n\n- Identifying and implementing improvements and optimisations in our model development and management processes, driving more efficient and standardised ways of working, leading by example in what you deliver\n\n- Driving the strategic utilisation of model outputs for decision making, working with the Global Targeting squad to use model outputs to change what users see\n\nWhat you’ll need to succeed in the role\n\n- A self-starter mindset: curious, collaborative, and committed to continuous learning - including the adoption of new tools as they emerge. You stay abreast of advances in ML and AI, demonstrating the judgement required to assess when newer techniques will outperform conventional ones and when they won’t\n\n- A desire to deeply understand a problem and its importance to the business before attempting to solve it, and being comfortable proactively seeking that context rather than waiting for it\n\n- A strong ability to think critically about, and reason concisely with, data. A drive to understand our users, products, and how users interact with them, and to build an advanced knowledge of our data assets and how these connect to our users’ financial wellbeing through the product experience\n\n- Advanced Python and SQL skills, and a strong understanding of dbt and Analytics Engineering for feature engineering. In-depth knowledge of varied statistical and machine learning techniques. You're capable across the full model lifecycle, including how models get deployed and maintained effectively in a production environment\n\n- Demonstrable experience of using business-domain knowledge to drive model development or derive insights from data\n\n- The ability to explain the key findings from complex analysis and modelling exercises to both technical and non-technical audiences. You feel at home interacting with stakeholders from across different specialisms around the organisation\n\nWe’d especially love to hear from you if you have\n\n- Experience using AI tools as part of your everyday workflow, with the judgement to know what to trust, what to verify, and when the output isn't good enough. We’re increasingly adopting AI tools as part of our development cycle, so an interest and knowledge of harnessing these effectively would be highly valued\n\n- Hands-on experience developing and delivering solutions based on emerging ML/AI approaches in Deep Learning, such as representation learning, sequence models, transformer-based modelling, or foundation models\n\n- Experience developing or working on real-time / near real-time inference solutions and the infrastructure to support them\n\n- Experience working with and deploying solutions into Databricks\n\n- Experience working in a product-focussed environment, partnering closely with cross-functional teams to build and iterate quickly\n\n- A good understanding of consumer lending and the key drivers of credit and affordability strategies, as well as familiarity with credit bureau data and its effective utilisation for building predictive ML models\n\n- A postgraduate degree or equivalent qualification in a STEM field\n\nWhy ClearScore?\n\nClearScore is the UK's #1 credit score and report app. We are also present in South Africa, Australia and Canada, with more than 20 million users globally and growing fast. Someone joins ClearScore every 20 seconds. We have established relationships with over 50 of the main lenders in the U.K., and have been a trusted tool for customers to manage their credit ",
-   "salary_text": null,
-   "key": "greenhouse:clearscoretechnologylimited:4962201101",
-   "is_new": false,
-   "first_seen": "2026-10-09"
-  },
-  {
-   "ats": "greenhouse",
    "token": "deliveroo",
    "id": "8202582",
    "company": "Deliveroo ",
@@ -422,22 +422,6 @@
    "first_seen": "2026-10-09"
   },
   {
-   "ats": "lever",
-   "token": "zopa",
-   "id": "b00f2b6a-6c60-4b6e-8f8e-5c3630b1240c",
-   "company": "zopa",
-   "role": "Product Analyst (Mid and Senior Level) - Joint Account",
-   "location": "London; hybrid",
-   "url": "https://jobs.lever.co/zopa/b00f2b6a-6c60-4b6e-8f8e-5c3630b1240c",
-   "posted": "2026-09-23",
-   "updated": null,
-   "description": "Our Story\n \nHello there. We’re Zopa.\n \nWe started our journey back in 2005, building the first ever peer-to-peer lending company. Fast forward to 2020 and we launched Zopa Bank. A bank that listens to what our customers don’t like about finance and does the opposite. We’re redefining what it feels like to work in finance. Our vision for a new era of banking puts people front and centre — we’ve built a business that empowers everyone to aim high, every day, to move finance forward. Find out more about our fantastic offerings at Zopa.com! \n \nWe’re incredibly proud of our achievements and none of it would be possible without the amazing team here. It’s not just industry awards we’re winning, we’ve also been named in the top three UK’s Most Loved Workplaces. \n \nIf you embrace unconventional challenges, are unafraid to think differently and are driven to make an outsized impact, you’ll thrive here at Zopa, so join us, and make it count. Want to see us in action? Follow us on Instagram @zopalife\n\n\nAt Zopa, analysts are the people who inspire ideas and strategies to drive our business forward and make our products better for customers. Our analysts are a mix of creative problem solvers and number whizzes with a passion for translating data into business opportunities and delivering insights to drive decision-making. They're also excellent communicators with the ability to story-tell with data to both technical and non-technical stakeholders.\n\nOur analysts are deeply embedded into the business and will interact with individuals at every level, from managers to our leadership team.\n\nThe role \n\nWe’re looking for a Product Analyst to join our Joint Current Account team. \n\nYou will be joining the team as they launch a new product that is fundamental to the bank’s future growth ambitions. We operate like a startup within the wider bank; we’re obsessive about our mission to build a powerfully simple to use and feature-rich everyday account that customers will love.\n\nAs a Product Analyst, you will develop a detailed understanding of who our customers are and how they use the account, guiding product development towards innovative features and experiences and owning customer outcomes.\n\nThis role is ideal for someone who wants to work in a fast-paced environment where you can have an outsized impact in the early stages of a new product. With so many decisions to inform, quick high conviction directional insights will sometimes be more valuable than achieving 100% precision with every analysis.\n\n\nA day in the life \n- Partnering with Product Managers, Designers, Engineers and Analysts across Zopa, delivering trusted insights daily to inform decisions and improve the Joint Account product\n\n- Designing and evaluating statistically rigorous experiments to support rapid iterative product development as we test our way through uncertainty\n\n- Defining metrics that will be our source of truth for product performance, quality of user experience, and progress on key results\n\n- Owning your analytics roadmap, proactively identifying opportunities for further analysis and prioritising the highest impact work\n\n- Building at the cutting edge of AI-enabled analytics, developing new tools for natural language insight generation and powerful internal data apps\n\nAbout you\n- Technical: Experience in an analytical role with strong data manipulation skills in SQL and/or Python. You’re comfortable getting stuck into large datasets and extracting insight that drives decision making \nTo note, hands-on SQL will be assessed at 1st Stage, and you will need to complete the assessment independently, without any AI tools\n\n- Delivery: You’ve worked in a fast-paced environment (e.g. fintech, start-up, consulting). You prioritise for impact and strike the right balance between precision and effort depending on the context \n\n- Clarity: You thrive in an environment with unstructured, open-ended problems. You’re able isolate signal from the noise and bring clarity to decision-makers \n\n- Influence: You communicate clearly and explain complex concepts to both technical and non-technical stakeholders. You’re not afraid to challenge where appropriate, but you always approach others with respect and sensitivity\n\n- Motivation: You are self-starter with a bias to action who doesn’t wait to be told what to do. You’re excited about building innovative banking products \n\nNice to have\n\n- You’ve conducted experiments such as A/B tests and run causal analyses to isolate statistically significant impacts of product changes and other events\n\n- You're an expert at creating intuitive data visualisations and self-serve data products that tell a story\n\n- You’re used to working in cross-functional teams, collaborating with a variety of stakeholders across different disciplines\n\n- You’ve defined and built metrics to track product performance on conversion, activation, retention and engagement\n\n- You have experience working with consumer-facing fintech (or similar) digital products",
-   "salary_text": null,
-   "key": "lever:zopa:b00f2b6a-6c60-4b6e-8f8e-5c3630b1240c",
-   "is_new": false,
-   "first_seen": "2026-10-21"
-  },
-  {
    "ats": "greenhouse",
    "token": "monzo",
    "id": "8232732",
@@ -446,7 +430,7 @@
    "location": "Barcelona; Cardiff, London or Remote (UK); London",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8232732",
    "posted": "2026-09-30",
-   "updated": "2026-12-14",
+   "updated": "2026-12-17",
    "description": "🚀 We’re on a mission to make money work for everyone.\n\nWe’re waving goodbye to the complicated and confusing ways of traditional banking.\n\nAfter starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp;personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and&nbsp;combine their pensions with us.&nbsp;\n\nWith our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!\n\nWe’re not only about selling products - we want to solve problems and change lives through Monzo.\n\n&nbsp;\n📍 London or Barcelona | UK remote | 💰 £124,400 - 165,000 + Incentive Awards tied to your performance + Benefits | Technology — Data\n\nWe’re looking for a Staff Data Scientist excited to help build the bank of the future. This is a senior individual contributor role for someone who combines deep technical expertise with strong commercial judgement and can apply both to Monzo’s most important and complex challenges.\n\nAt Monzo, we’re building a bank that is fair, transparent and a delight to use. We’re growing extremely fast and have over 11 million customers in the UK. We’ve built a product that people love and more than 80% of our growth comes from word of mouth and referrals.\n\nEnable Monzo to Make Better Decisions, Faster\n\nWe have a strong culture of data-driven decision making across the whole company. And we’re great believers in powerful, real-time analytics and empowerment of the wider business. All our data lives in one place and is super easy to use. 90% of day-to-day data-driven decisions are covered by self-serve analytics through Looker, which gives data scientists the headspace to focus on more impactful business questions and analyses.\n\nAs a Staff Data Scientist, you’ll lead efforts on strategically important, business-critical problems. You’ll apply judgement in areas of organisational or technical complexity, steward initiatives end-to-end, and focus your hands-on contribution where it can create the greatest impact. You’ll be a trusted technical partner to senior leaders, raise the bar for Data Science across Monzo, and build capability in others through coaching, reusable approaches and clear standards.\n\nOur Data Science team ⭐\n\nWe are excited to be expanding and are hiring across our Data Science teams. Whether your interests lie in Borrowing, Growth, Payments, Fincrime, Wealth or Core, we are looking for versatile people who can contribute across squads and collectives. While we allocate teams after the interview process, we aim to match your skills and aspirations with the most suitable role. Throughout the process, you will meet team members from across our Data Science collectives, who will guide you through the opportunities available. Join us and be part of shaping our future!\n\n🔑You’ll play a key role by...\n\n- Shape and lead the data strategy for a large domain or collective, connecting customer and commercial goals to a clear portfolio of high-impact Data Science work\n\n- Identify, frame and lead strategically important problems where the path is ambiguous, dependencies span teams, and decisions involve meaningful customer, commercial, regulatory or operational trade-offs\n\n- Partner with senior leaders across product, engineering, ML, design, research, risk and operations, bringing an independent technical perspective that influences strategy and turns it into measurable outcomes\n\n- Establish measurement strategies and metric maps that clarify how customer behaviour, product changes and business outcomes connect, enabling teams to test assumptions and make better decisions faster\n\n- Set and evolve best practices for experimentation, causal inference, forecasting, optimisation and decision science, choosing methods that are proportionate to the decision and its risks\n\n- Remain hands-on where your expertise is most valuable: exploring complex data, designing analyses and experiments, building models or prototypes, and resolving the hardest technical questions\n\n- Steward critical data products and initiatives end-to-end, ensuring they are robust, well-governed, clearly documented and adopted by the people who need them\n\n- Balance pace and analytical rigour, making pragmatic trade-offs while protecting the quality, reproducibility and interpretability of your work\n\n- Raise Data Science standards across Monzo through technical direction, proposals, reviews, reusable methods and thoughtful challenge\n\n- Coach and mentor data scientists and analytics engineers, using live projects and wider discipline initiatives to build sustainable capability beyond your own individual output\n\n🤩 We’d love to hear from you if…\n\n- You have an exceptional track record of leading complex, business-critical Data Science work from ambiguous problem framing through to measurable outcomes\n\n- You have shaped strategy across a large product or business domain and can influence senior leaders through clear, independent judgement\n\n- You bring deep expertise across several Data Science disciplines and can set the technical direction for work involving significant complexity, uncertainty or risk\n\n- You repeatedly create clarity across organisational boundaries, resolve difficult dependencies and turn long-term strategy into decisive action\n\n- You communicate complex ideas, assumptions and risks with clarity, and hold a consistently high bar for analytical quality, governance and reproducibility\n\n- You remain a highly credible hands-on practitioner with SQL and Python, while raising standards and multiplying the impact of experienced colleagues\n\nThe interview process:\n\nOur interview process involves:\n\n- Recruiter Call\n\n- Initial Call\n\n- Technical assessment\n\n- Final Intervi",
    "salary_text": null,
    "key": "greenhouse:monzo:8232732",
@@ -638,7 +622,7 @@
    "location": "London",
    "url": "https://job-boards.greenhouse.io/monzo/jobs/8385865",
    "posted": "2026-11-18",
-   "updated": "2026-12-14",
+   "updated": "2026-12-17",
    "description": "🚀 We’re on a mission to make money work for everyone.\n\nWe’re waving goodbye to the complicated and confusing ways of traditional banking.\n\nAfter starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp;personal and business bank accounts, we offer joint accounts, accounts for 16-17 year olds, a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save, invest and&nbsp;combine their pensions with us.&nbsp;\n\nWith our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!\n\nWe’re not only about selling products - we want to solve problems and change lives through Monzo.\n\n&nbsp;\n📍London | 💰£56,100 - £64,000 ➕ Incentive Awards tied to your performance ➕ Benefits | Hear from the team ✨ \n\n⭐ Our Regulatory team\n\nWe are looking for a curious, adaptive and data-focused Senior Regulatory Reporting Analyst with a strong attention to detail to join our regulatory reporting team at Monzo. The team is responsible for understanding our prudential regulatory reporting requirements, working on projects and submissions relating to these and collaborating with teams across Monzo.\n\n🔑 You’ll play a key role by…\n\n- Taking ownership of the preparation, analysis and submission of regulatory reporting requirements (e.g. Capital, Liquidity)\n\n- Ensuring compliance with the applicable regulatory interpretations\n\n- Assisting the wider team in producing Monzo’s capital and liquidity regulatory reporting and disclosures (including Pillar 3)\n\n- Executing and improving the controls required to ensure regulatory reporting is timely, accurate and complete\n\n- Ensuring high data quality by performing data profiling and investigating data quality issues\n\n- Using data visualisation tools to build dashboards and facilitate sign-off and useful insights\n\n- Partnering with teams internally to help them make informed business decisions and providing input into new product launches\n\n- Designing brilliant ways to automate your work and leverage technology to ensure we scale with the business\n\n🤩We’d love to hear from you if…\n\n- You have a good understanding of capital requirements, liquidity reports and regulatory frameworks\n\n- You’re excited by data and have a sharp eye for detail\n\n- You have knowledge of coding languages (SQL would be a bonus), although a willingness to learn is just fine&nbsp;\n\n- You have strong analytical skills, high attention to detail and the ability to meet tight deadlines\n\n- You want to automate or enhance recurring processes, particularly by leveraging technology, and implement changes in collaboration with IT and regulatory change teams.\n\n🙌 What’s in it for you\n\n💰 £56,100 - £64,000 ➕ Incentive Awards tied to your performance\n\n📍 This role is based in our London office, with a hybrid working approach\n\n⏰ We offer flexible working hours and trust you to work enough hours to do your job well, and at times that suit you and your team.&nbsp;\n\n📚 £1,000 learning budget each year to use on books, training courses and conferences.\n\n➕ Plus lots more! Read our full list of benefits.\n\n🌈 The application journey has 4 key steps:\n\n- Phone call with recruiter\n\n- Initial call with hiring manager (30 mins)\n\n- Technical interview with hiring manager and team member (45 mins)\n\n- Monzo behavioural interview (45 min)\n\nThis process should take around 3 - 4 weeks - your schedule is really important to us, so we promise to be as flexible as possible!&nbsp;\n\nWe’ll only close this role once we have enough applications for the next stage. Please submit your application as soon as possible to make sure you don’t miss out.\n\nWe have some guidelines on using Artificial Intelligence (AI) to ace an application and interview at Monzo 🤖&nbsp;You can read them here.\n\n#LI-NZ1\n\nEqual opportunities for everyone\n\nDiversity and inclusion are a priority for us and we’re making sure we have lots of support for all of our people to grow at Monzo. At Monzo, we’re embracing diversity by fostering an inclusive environment for all people to do the best work of their lives with us. This is integral to our mission of making money work for everyone. You can read more in our blog, 2026 Diversity and Inclusion Report and 2025 Gender Pay Gap Report.\n\nWe’re an equal opportunity employer. All applicants will be considered for employment without attention to age, ethnicity, religion, sex, sexual orientation, gender identity, family or parental status, national origin, or veteran, neurodiversity or disability status.\n\nIf you have a preferred name, please use it to apply. We don't need full or birth names at application stage.",
    "salary_text": null,
    "key": "greenhouse:monzo:8385865",
