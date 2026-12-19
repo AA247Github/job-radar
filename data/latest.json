@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T11:35:32Z",
+ "generated_at": "2026-12-19T10:59:28Z",
  "counts": {
   "matches": 39,
-  "new": 1,
+  "new": 0,
   "boards_ok": 26,
   "boards_failed": 2
  },
@@ -10,7 +10,7 @@
   {
    "ats": "greenhouse",
    "token": "swordhealth",
-   "open_jobs": 20
+   "open_jobs": 19
   },
   {
    "ats": "greenhouse",
@@ -20,7 +20,7 @@
   {
    "ats": "greenhouse",
    "token": "monzo",
-   "open_jobs": 63
+   "open_jobs": 58
   },
   {
    "ats": "greenhouse",
@@ -40,7 +40,7 @@
   {
    "ats": "greenhouse",
    "token": "gocardless",
-   "open_jobs": 26
+   "open_jobs": 27
   },
   {
    "ats": "greenhouse",
@@ -55,12 +55,12 @@
   {
    "ats": "greenhouse",
    "token": "clearscoretechnologylimited",
-   "open_jobs": 11
+   "open_jobs": 12
   },
   {
    "ats": "ashby",
    "token": "accurx",
-   "open_jobs": 11
+   "open_jobs": 10
   },
   {
    "ats": "ashby",
@@ -75,7 +75,7 @@
   {
    "ats": "ashby",
    "token": "synthesia",
-   "open_jobs": 12
+   "open_jobs": 11
   },
   {
    "ats": "ashby",
@@ -90,7 +90,7 @@
   {
    "ats": "ashby",
    "token": "paddle",
-   "open_jobs": 9
+   "open_jobs": 8
   },
   {
    "ats": "ashby",
@@ -100,7 +100,7 @@
   {
    "ats": "ashby",
    "token": "multiverse",
-   "open_jobs": 15
+   "open_jobs": 17
   },
   {
    "ats": "ashby",
@@ -110,22 +110,22 @@
   {
    "ats": "ashby",
    "token": "tem",
-   "open_jobs": 20
+   "open_jobs": 17
   },
   {
    "ats": "lever",
    "token": "palantir",
-   "open_jobs": 314
+   "open_jobs": 315
   },
   {
    "ats": "lever",
    "token": "veeva",
-   "open_jobs": 870
+   "open_jobs": 873
   },
   {
    "ats": "lever",
    "token": "zopa",
-   "open_jobs": 30
+   "open_jobs": 31
   },
   {
    "ats": "lever_eu",
@@ -135,7 +135,7 @@
   {
    "ats": "lever_eu",
    "token": "ivcevidensia",
-   "open_jobs": 609
+   "open_jobs": 612
   }
  ],
  "discovered_tokens": [
@@ -166,7 +166,7 @@
   {
    "ats": "greenhouse",
    "token": "deliveroo",
-   "open_jobs": 189,
+   "open_jobs": 188,
    "matching": 4
   },
   {
@@ -184,13 +184,13 @@
   {
    "ats": "ashby",
    "token": "elevenlabs",
-   "open_jobs": 90,
+   "open_jobs": 87,
    "matching": 1
   },
   {
    "ats": "ashby",
    "token": "trainline",
-   "open_jobs": 35,
+   "open_jobs": 33,
    "matching": 3
   },
   {
@@ -213,22 +213,6 @@
   }
  ],
  "jobs": [
-  {
-   "ats": "greenhouse",
-   "token": "prolific",
-   "id": "5083180101",
-   "company": "Prolific ",
-   "role": "Senior Data Scientist",
-   "location": "London, United Kingdom",
-   "url": "https://job-boards.eu.greenhouse.io/prolific/jobs/5083180101",
-   "posted": "2026-12-17",
-   "updated": "2026-12-17",
-   "description": "Senior Data Scientist&nbsp;\n\nProlific is not just another player in the AI space – we are the architects of the human data infrastructure that's reshaping the landscape of AI development. In a world where foundational AI technologies are increasingly commoditised, it's the quality and diversity of human-generated data that truly differentiates products and models.\n\n&nbsp;\n\nThe Role\n\nWe’re looking for a Senior Product Data Scientist to join one of our product teams. You’ll use data, experimentation and product judgement to help the team understand what’s working, decide where to focus, and measure the impact of what it ships.&nbsp;This is a role for someone who enjoys ambiguity. Problems aren’t always neatly defined, and you’ll have real influence over how they get framed, measured and prioritised.&nbsp;This is a product data science role, not a machine learning role. You’ll focus on causal inference, experimentation and analytics rather than building ML models.\n\n&nbsp;\n\nWhat you’ll be doing\n\n- Define the metrics that capture success for your product area, and work with PMs to turn them into KRs\n\n- Design, run and interpret A/B tests and other experiments\n\n- Apply quasi-experimental methods (e.g. diff-in-diff, propensity score matching) where randomisation isn’t possible\n\n- Carry out analysis that answers open-ended product questions and turns findings into clear recommendations\n\n- Build dashboards that let the team track its own progress\n\n- Take an active role in planning, bringing product and business thinking as well as data\n\n&nbsp;\n\nWhat you’ll bring\n\n- Strong SQL and strong Python for data wrangling, analysis and visualisation\n\n- Experience designing and running A/B tests in practice, including the trade-offs and complications that come up outside the textbook\n\n- Familiarity with quasi-experimental methods (e.g. diff-in-diff, propensity score matching) for cases where randomisation isn’t possible\n\n- Strong data visualisation skills and the ability to communicate findings to non-technical audiences\n\n- Experience working with business stakeholders in ambiguous environments, where the problem isn’t yet well defined\n\n&nbsp;\n\nWhy Prolific is a great place to work\n\nWe've built a unique platform that connects researchers and companies with a global pool of participants, enabling the collection of high-quality, ethically sourced human behavioural data and feedback. This data is the cornerstone of developing more accurate, nuanced, and aligned AI systems.\n\nWe believe that the next leap in AI capabilities won't come solely from scaling existing models, but from integrating diverse human perspectives and behaviours into AI development. By providing this crucial human data infrastructure, Prolific is positioning itself at the forefront of the next wave of AI innovation – one that reflects the breadth and the best of humanity.\n\nWorking for us will place you at the forefront of AI innovation, providing access to our unique human data platform and opportunities for groundbreaking research. Join us to enjoy a competitive salary, benefits, and remote working within our impactful, mission-driven culture.\n\n&nbsp;\n\nLinks to more information on Prolific\n\nBenefits&nbsp;\n\nExternal Handbook&nbsp;\n\nWebsite&nbsp;\n\nYoutube&nbsp;\n\n&nbsp;\n\nPrivacy Statement\n\nBy submitting your application, you agree that Prolific may collect your personal data for recruiting and global organisation planning. Prolific's&nbsp;Candidate Privacy Notice&nbsp;explains what personal information Prolific may process, where Prolific may process your personal information, its purposes for processing your personal information, and the rights you can exercise over Prolific use of your personal information.",
-   "salary_text": null,
-   "key": "greenhouse:prolific:5083180101",
-   "is_new": true,
-   "first_seen": "2026-12-18"
-  },
   {
    "ats": "greenhouse",
    "token": "monzo",
@@ -836,6 +820,22 @@
    "key": "ashby:elevenlabs:e53c5be6-5c1a-4870-ad85-8397a1f201de",
    "is_new": false,
    "first_seen": "2026-10-09"
+  },
+  {
+   "ats": "greenhouse",
+   "token": "prolific",
+   "id": "5083180101",
+   "company": "Prolific ",
+   "role": "Senior Data Scientist",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.eu.greenhouse.io/prolific/jobs/5083180101",
+   "posted": "2026-12-17",
+   "updated": "2026-12-17",
+   "description": "Senior Data Scientist&nbsp;\n\nProlific is not just another player in the AI space – we are the architects of the human data infrastructure that's reshaping the landscape of AI development. In a world where foundational AI technologies are increasingly commoditised, it's the quality and diversity of human-generated data that truly differentiates products and models.\n\n&nbsp;\n\nThe Role\n\nWe’re looking for a Senior Product Data Scientist to join one of our product teams. You’ll use data, experimentation and product judgement to help the team understand what’s working, decide where to focus, and measure the impact of what it ships.&nbsp;This is a role for someone who enjoys ambiguity. Problems aren’t always neatly defined, and you’ll have real influence over how they get framed, measured and prioritised.&nbsp;This is a product data science role, not a machine learning role. You’ll focus on causal inference, experimentation and analytics rather than building ML models.\n\n&nbsp;\n\nWhat you’ll be doing\n\n- Define the metrics that capture success for your product area, and work with PMs to turn them into KRs\n\n- Design, run and interpret A/B tests and other experiments\n\n- Apply quasi-experimental methods (e.g. diff-in-diff, propensity score matching) where randomisation isn’t possible\n\n- Carry out analysis that answers open-ended product questions and turns findings into clear recommendations\n\n- Build dashboards that let the team track its own progress\n\n- Take an active role in planning, bringing product and business thinking as well as data\n\n&nbsp;\n\nWhat you’ll bring\n\n- Strong SQL and strong Python for data wrangling, analysis and visualisation\n\n- Experience designing and running A/B tests in practice, including the trade-offs and complications that come up outside the textbook\n\n- Familiarity with quasi-experimental methods (e.g. diff-in-diff, propensity score matching) for cases where randomisation isn’t possible\n\n- Strong data visualisation skills and the ability to communicate findings to non-technical audiences\n\n- Experience working with business stakeholders in ambiguous environments, where the problem isn’t yet well defined\n\n&nbsp;\n\nWhy Prolific is a great place to work\n\nWe've built a unique platform that connects researchers and companies with a global pool of participants, enabling the collection of high-quality, ethically sourced human behavioural data and feedback. This data is the cornerstone of developing more accurate, nuanced, and aligned AI systems.\n\nWe believe that the next leap in AI capabilities won't come solely from scaling existing models, but from integrating diverse human perspectives and behaviours into AI development. By providing this crucial human data infrastructure, Prolific is positioning itself at the forefront of the next wave of AI innovation – one that reflects the breadth and the best of humanity.\n\nWorking for us will place you at the forefront of AI innovation, providing access to our unique human data platform and opportunities for groundbreaking research. Join us to enjoy a competitive salary, benefits, and remote working within our impactful, mission-driven culture.\n\n&nbsp;\n\nLinks to more information on Prolific\n\nBenefits&nbsp;\n\nExternal Handbook&nbsp;\n\nWebsite&nbsp;\n\nYoutube&nbsp;\n\n&nbsp;\n\nPrivacy Statement\n\nBy submitting your application, you agree that Prolific may collect your personal data for recruiting and global organisation planning. Prolific's&nbsp;Candidate Privacy Notice&nbsp;explains what personal information Prolific may process, where Prolific may process your personal information, its purposes for processing your personal information, and the rights you can exercise over Prolific use of your personal information.",
+   "salary_text": null,
+   "key": "greenhouse:prolific:5083180101",
+   "is_new": false,
+   "first_seen": "2026-12-18"
   }
  ]
 }
