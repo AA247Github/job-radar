@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:29:02Z",
+ "generated_at": "2026-12-22T12:57:27Z",
  "counts": {
   "matches": 39,
   "new": 0,
@@ -10,7 +10,7 @@
   {
    "ats": "greenhouse",
    "token": "swordhealth",
-   "open_jobs": 19
+   "open_jobs": 18
   },
   {
    "ats": "greenhouse",
@@ -35,7 +35,7 @@
   {
    "ats": "greenhouse",
    "token": "tide",
-   "open_jobs": 88
+   "open_jobs": 89
   },
   {
    "ats": "greenhouse",
@@ -55,12 +55,12 @@
   {
    "ats": "greenhouse",
    "token": "clearscoretechnologylimited",
-   "open_jobs": 12
+   "open_jobs": 13
   },
   {
    "ats": "ashby",
    "token": "accurx",
-   "open_jobs": 10
+   "open_jobs": 9
   },
   {
    "ats": "ashby",
@@ -75,7 +75,7 @@
   {
    "ats": "ashby",
    "token": "synthesia",
-   "open_jobs": 11
+   "open_jobs": 14
   },
   {
    "ats": "ashby",
@@ -100,7 +100,7 @@
   {
    "ats": "ashby",
    "token": "multiverse",
-   "open_jobs": 18
+   "open_jobs": 20
   },
   {
    "ats": "ashby",
@@ -120,7 +120,7 @@
   {
    "ats": "lever",
    "token": "veeva",
-   "open_jobs": 871
+   "open_jobs": 868
   },
   {
    "ats": "lever",
@@ -135,7 +135,7 @@
   {
    "ats": "lever_eu",
    "token": "ivcevidensia",
-   "open_jobs": 613
+   "open_jobs": 622
   }
  ],
  "discovered_tokens": [
@@ -146,15 +146,9 @@
    "matching": 0
   },
   {
-   "ats": "lever",
-   "token": "healx",
-   "open_jobs": 1,
-   "matching": 0
-  },
-  {
    "ats": "ashby",
    "token": "marshmallow",
-   "open_jobs": 11,
+   "open_jobs": 9,
    "matching": 1
   },
   {
@@ -166,13 +160,13 @@
   {
    "ats": "greenhouse",
    "token": "deliveroo",
-   "open_jobs": 186,
+   "open_jobs": 179,
    "matching": 4
   },
   {
    "ats": "ashby",
    "token": "birdie",
-   "open_jobs": 2,
+   "open_jobs": 3,
    "matching": 0
   },
   {
@@ -184,7 +178,7 @@
   {
    "ats": "ashby",
    "token": "elevenlabs",
-   "open_jobs": 84,
+   "open_jobs": 79,
    "matching": 1
   },
   {
@@ -194,9 +188,15 @@
    "matching": 3
   },
   {
+   "ats": "greenhouse",
+   "token": "ohme",
+   "open_jobs": 1,
+   "matching": 0
+  },
+  {
    "ats": "ashby",
    "token": "teya",
-   "open_jobs": 99,
+   "open_jobs": 98,
    "matching": 1
   }
  ],
