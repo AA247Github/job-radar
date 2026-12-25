@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T12:46:09Z",
+ "generated_at": "2026-12-25T12:34:08Z",
  "counts": {
-  "matches": 40,
-  "new": 1,
-  "boards_ok": 26,
-  "boards_failed": 2
+  "matches": 39,
+  "new": 0,
+  "boards_ok": 25,
+  "boards_failed": 3
  },
  "live_tokens": [
   {
@@ -25,7 +25,7 @@
   {
    "ats": "greenhouse",
    "token": "wise",
-   "open_jobs": 17
+   "open_jobs": 18
   },
   {
    "ats": "greenhouse",
@@ -35,7 +35,7 @@
   {
    "ats": "greenhouse",
    "token": "tide",
-   "open_jobs": 84
+   "open_jobs": 81
   },
   {
    "ats": "greenhouse",
@@ -50,7 +50,7 @@
   {
    "ats": "greenhouse",
    "token": "isomorphiclabs",
-   "open_jobs": 40
+   "open_jobs": 41
   },
   {
    "ats": "greenhouse",
@@ -123,11 +123,6 @@
    "open_jobs": 869
   },
   {
-   "ats": "lever",
-   "token": "zopa",
-   "open_jobs": 31
-  },
-  {
    "ats": "lever_eu",
    "token": "numan",
    "open_jobs": 11
@@ -135,7 +130,7 @@
   {
    "ats": "lever_eu",
    "token": "ivcevidensia",
-   "open_jobs": 619
+   "open_jobs": 622
   }
  ],
  "discovered_tokens": [
@@ -166,7 +161,7 @@
   {
    "ats": "ashby",
    "token": "birdie",
-   "open_jobs": 3,
+   "open_jobs": 4,
    "matching": 0
   },
   {
@@ -178,7 +173,7 @@
   {
    "ats": "ashby",
    "token": "elevenlabs",
-   "open_jobs": 70,
+   "open_jobs": 66,
    "matching": 1
   },
   {
@@ -210,25 +205,14 @@
    "ats": "ashby",
    "token": "lendable",
    "error": "HTTP 404"
+  },
+  {
+   "ats": "lever",
+   "token": "zopa",
+   "error": "TimeoutError: The read operation timed out"
   }
  ],
  "jobs": [
-  {
-   "ats": "ashby",
-   "token": "paddle",
-   "id": "c7c490d4-dfac-4921-bfe5-4e61e6ad8387",
-   "company": "paddle",
-   "role": "Staff Data Scientist",
-   "location": "UK; Portugal; Ireland; remote",
-   "url": "https://jobs.ashbyhq.com/paddle/c7c490d4-dfac-4921-bfe5-4e61e6ad8387",
-   "posted": "2026-12-23",
-   "updated": "2026-12-23",
-   "description": "What do we do?\n\nPaddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence.\nAs Merchant of Record, Paddle takes on full liability for selling globally, from payments and tax compliance to fraud prevention, billing, and support for their customers. It runs everything as one system and works alongside its customers to improve it with every transaction, helping them grow revenue, reduce cost, and manage risk.\nPaddle is backed by KKR, FTV Capital, Kindred, Notion Capital, and 83North.\n\n \n\nThe role:\n\nWe’re hiring a Staff Data Scientist to lead how Paddle automates decisions in its product. As Merchant of Record, we hold data that no payment provider or billing platform has on its own: subscription and pricing context alongside the outcome of every payment, across thousands of software businesses. Your job is to work out where automating a decision pays, get the hardest systems live, and keep them earning.\n\nData Science at Paddle owns automated decisioning in the product: rules, machine learning models and agents that act on their own. Decision-support analytics sits with other teams.\n\nYou’ll lead decisioning for one area of the business: choosing with Product and Finance which decisions to automate, building the most difficult ones yourself, and setting patterns that later systems reuse. The areas we’re looking at are payment performance and revenue recovery, sales and marketing operations, growth and monetisation, and risk, trust and compliance. There’s no ML engineering team to hand over to, so running systems in production is your job too.\n\nThis is a hands-on individual contributor role, and one of the first hires in a new team. You’ll lead through your work and judgement rather than through direct reports. You’ll report to the Director of Data Science, a role we’re also hiring for, and to the VP of Data until they join.\n\nTwo things matter most: a track record of running decisioning systems in production, and strong commercial judgement.\n\n \n\nWhat you’ll do:\n\n - Lead decisioning for your area: agree with Product, Finance and Risk which decisions to automate, in what order, and which to leave alone.\n\n - Build the hardest systems yourself, from back-test to live, and answer for their results once they’re running.\n\n - Set how Paddle runs automated decisions: monitoring, staged rollout, rollback, retraining and incident reviews, worked out with Engineering and Data Platform so each new system starts from a proven pattern.\n\n - Make the investment case: size each opportunity in money, set out the trade-offs between revenue, cost and risk for senior leaders, and report what was delivered against the estimate.\n\n - Set the standard for proving value: a controlled test against the current approach, long-running holdouts where they’re worth the cost, and a method Finance co-signs.\n\n - Build compliance into the design with Legal and Risk: decisions we can explain and audit, human review where the stakes are high, and assessments under GDPR and the EU AI Act where they apply.\n\n - Help other data scientists get better, through design reviews, pairing and hiring.\n\n \n\nWe’d love to hear from you if you have:\n\n - Have run several decisioning systems in production, for long enough to see them drift, break and need replacing. The business relied on them, at volume. You’ve led the response when one went wrong, and changed how your team builds because of it. Prototypes, dashboards and models handed over at launch aren’t what we’re hiring for.\n\n - Have strong commercial judgement: you can work out how a business makes its margin and which decisions move it. You’ve found opportunities nobody asked for, made the case in money, delivered against it, and turned down work that wouldn’t pay back.\n\n - Still build: you write production Python and SQL, and senior engineers trust your view on latency, availability and failure modes.\n\n - Have depth in the methods behind automated decisions, such as propensity models, uplift models and optimisation, and a working knowledge of LLM agents and how to evaluate them. You argue for rules when rules are enough.\n\n - Are rigorous about measurement, and used to having Finance test your numbers.\n\n - Influence without authority: leaders in Product, Finance or Risk have changed course because of your work, and other data scientists have grown by working with you.\n\nIt helps if you’ve worked somewhere decisions are measured in money every day, such as payments, lending, insurance or gambling, or if you’ve run real-time decisioning. Neither is a requirement.\n\n \n\nEveryone is welcome at Paddle\n\nAt Paddle, we’re committed to removing invisible barriers, both for our customers and within our own teams. We recognise and celebrate that every Paddler is unique and we welcome every individual perspective. As an inclusive employer, we don’t care if, or where, you studied, what you look like or where you’re from. We’re more interested in your craft, curiosity, passion for learning and what you’ll add to our culture. We encourage you to apply even if you don’t match every part of the job ad, especially if you’re part of an underrepresented group.\n\nPlease let us know if there’s anything we can do to better support you through the application process and in the workplace. We will do everything we can to support any accommodations needed. We’re committed to building a diverse team where everyone feels safe to be their authentic self. Let’s grow together.\n\n \n\nWhy you’ll love working at Paddle\n\nWe’re a diverse, growing group of Paddlers who pride ourselves on our transparent, collaborative and respectful culture.\n\nWe live and breathe our values, which are:\n\n - Paddle Together - “None of us, is as smart as all of us”\n\n - Paddle Simply - “Simple can be harder than complex: you have to get your thinking clean to make it",
-   "salary_text": null,
-   "key": "ashby:paddle:c7c490d4-dfac-4921-bfe5-4e61e6ad8387",
-   "is_new": true,
-   "first_seen": "2026-12-24"
-  },
   {
    "ats": "greenhouse",
    "token": "monzo",
@@ -598,22 +582,6 @@
    "first_seen": "2026-11-09"
   },
   {
-   "ats": "lever",
-   "token": "zopa",
-   "id": "b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0",
-   "company": "zopa",
-   "role": "Senior Data Analyst (Fraud & Financial Crime)",
-   "location": "London; hybrid",
-   "url": "https://jobs.lever.co/zopa/b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0",
-   "posted": "2026-11-13",
-   "updated": null,
-   "description": "Our Story\n \nHello there. We’re Zopa.\n \nWe started our journey back in 2005, building the first ever peer-to-peer lending company. Fast forward to 2020 and we launched Zopa Bank. A bank that listens to what our customers don’t like about finance and does the opposite. We’re redefining what it feels like to work in finance. Our vision for a new era of banking puts people front and centre — we’ve built a business that empowers everyone to aim high, every day, to move finance forward. Find out more about our fantastic offerings at Zopa.com! \n \nWe’re incredibly proud of our achievements and none of it would be possible without the amazing team here. It’s not just industry awards we’re winning, we’ve also been named in the top three UK’s Most Loved Workplaces. \n \nIf you embrace unconventional challenges, are unafraid to think differently and are driven to make an outsized impact, you’ll thrive here at Zopa, so join us, and make it count. Want to see us in action? Follow us on Instagram @zopalife\n\n\nWe’re looking for a Senior Data Analyst to join our Fraud & Financial Crime Analytics team at Zopa. \nYou’ll useyour analytical skills and hands-on SQL experienceto help protect our customers and the bank from fraud and financial crime, while making sure genuine customers experience as little friction as possible. Your initial focus will be on card transactions and related events, including card tokens and account takeover. \nThis is a hands-on role where you’ll own the analysis, implementation and ongoing performance of our controls. You’ll work with large datasets, identify emerging risks and use your findings to design and improve the rules and models that help keep our customers safe. \nYou don’t need to have worked in fraud or financial crime before. We’re looking for a strong analyst who enjoys solving complex problems, is curious about how things work and wants to build expertise in this area. \nWhy this role matters \nFraud and financial crime are constantly evolving, and so are the products and services we offer our customers. To grow safely, we need controls that can identify and prevent harm while allowing genuine customers to use their accounts with confidence. \nWe want to build the next generation of fraud and financial crime controls, using modern data, technology and AI to stay ahead of emerging threats and make our detection as effective as it can be. \nYou’ll be embedded in one of our product squads as part of the wider Fraud & Financial Crime Analytics team, working alongside Fraud Risk, Operations, Data Science, Engineering and Product. Together, you’ll help shape, build and continuously improve the controls that protect our customers. \nThis is one of the most impactful analytics roles in the business. In the same day, you could be triaging a new fraud risk, designing the controls to stop it and protecting our customers from harm. \nThis is an opportunity to bring your own ideas, shape how we solve problems and make a visible impact on both our customers and the business. \n\n\nA day in the life\n- \nOwn and improve controls: Analyse, implement, test and optimise rules and other controls that prevent and detect fraud and financial crime. \n\n- \nInvestigate emerging risks: Use data to identify suspicious patterns, understand changing threats and recommend practical ways to respond. \n\n- \nMeasure what matters: Monitor detection, losses, false positives and alert volumes to understand control performance and identify opportunities to improve. \n\n- \nTest and learn: Develop hypotheses and evaluate new approaches, balancing improvements in detection with the impact on genuine customers and Operations. \n\n- \nBuild the next generation of controls: Work with Data Science, Product and Engineering to explore how new data, models, AI and automation can improve our detection and how we work. \n\n- \nSupport change: Help implement and monitor model-led controls, and test and migrate controls as our platforms evolve. \n\n- \nShape your priorities: Work with the squad to identify and prioritise opportunities, influence decisions and share your knowledge with others.\n\nAbout you \n- \nStrong analytical experience and advanced SQL skills, including the ability to work confidently with large, complex datasets. \n\n- \nExperience using Python for analysis, or the ability and willingness to develop those skills. \n\n- \nA track record of owning complex analytical problems from initial question through to a clear recommendation or implemented change. \n\n- \nThe ability to take an open-ended problem, work out where to start and turn it into a clear analytical approach. \n\n- \nExperience using data to assess performance, identify opportunities and make decisions. \n\n- \nAn understanding of basic machine learning concepts and performance metrics, such as precision and recall, or exposure to using them to assess controls. \n\n- \nSound judgement and the ability to balance analytical rigour with the need to make timely decisions. \n\n- \nThe ability to tell a clear story with data and use your insights to influence technical and non-technical stakeholders. \n\n- \nA collaborative approach and confidence working with people across different teams and levels of seniority. \n\n- \nCuriosity about new tools and an interest in using AI and automation to improve how you work and the controls you build. \n\nIt would be great if you also have: \n\n- \nExperience in fraud, financial crime, risk analytics or another controls-focused environment. \n\n- \nExperience analysing card transactions, payments or customer behaviour. \n\n- \nStronger experience working with machine learning models, including evaluating, implementing or monitoring their performance. \n\n- \nExperience using AI tools such as Claude to support analysis, coding or automation. \n\n- \nExposure to decisioning systems, rule-based controls or experimentation. \n\n- \nExperience with data visualisation tools such as Tableau. \n\n- \nExperience in financial services, fintech or another fast-moving, product-led environment.\n\nI",
-   "salary_text": null,
-   "key": "lever:zopa:b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0",
-   "is_new": false,
-   "first_seen": "2026-11-17"
-  },
-  {
    "ats": "greenhouse",
    "token": "deliveroo",
    "id": "8220065",
@@ -852,6 +820,22 @@
    "key": "greenhouse:prolific:5083180101",
    "is_new": false,
    "first_seen": "2026-12-18"
+  },
+  {
+   "ats": "ashby",
+   "token": "paddle",
+   "id": "c7c490d4-dfac-4921-bfe5-4e61e6ad8387",
+   "company": "paddle",
+   "role": "Staff Data Scientist",
+   "location": "UK; Portugal; Ireland; remote",
+   "url": "https://jobs.ashbyhq.com/paddle/c7c490d4-dfac-4921-bfe5-4e61e6ad8387",
+   "posted": "2026-12-23",
+   "updated": "2026-12-23",
+   "description": "What do we do?\n\nPaddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence.\nAs Merchant of Record, Paddle takes on full liability for selling globally, from payments and tax compliance to fraud prevention, billing, and support for their customers. It runs everything as one system and works alongside its customers to improve it with every transaction, helping them grow revenue, reduce cost, and manage risk.\nPaddle is backed by KKR, FTV Capital, Kindred, Notion Capital, and 83North.\n\n \n\nThe role:\n\nWe’re hiring a Staff Data Scientist to lead how Paddle automates decisions in its product. As Merchant of Record, we hold data that no payment provider or billing platform has on its own: subscription and pricing context alongside the outcome of every payment, across thousands of software businesses. Your job is to work out where automating a decision pays, get the hardest systems live, and keep them earning.\n\nData Science at Paddle owns automated decisioning in the product: rules, machine learning models and agents that act on their own. Decision-support analytics sits with other teams.\n\nYou’ll lead decisioning for one area of the business: choosing with Product and Finance which decisions to automate, building the most difficult ones yourself, and setting patterns that later systems reuse. The areas we’re looking at are payment performance and revenue recovery, sales and marketing operations, growth and monetisation, and risk, trust and compliance. There’s no ML engineering team to hand over to, so running systems in production is your job too.\n\nThis is a hands-on individual contributor role, and one of the first hires in a new team. You’ll lead through your work and judgement rather than through direct reports. You’ll report to the Director of Data Science, a role we’re also hiring for, and to the VP of Data until they join.\n\nTwo things matter most: a track record of running decisioning systems in production, and strong commercial judgement.\n\n \n\nWhat you’ll do:\n\n - Lead decisioning for your area: agree with Product, Finance and Risk which decisions to automate, in what order, and which to leave alone.\n\n - Build the hardest systems yourself, from back-test to live, and answer for their results once they’re running.\n\n - Set how Paddle runs automated decisions: monitoring, staged rollout, rollback, retraining and incident reviews, worked out with Engineering and Data Platform so each new system starts from a proven pattern.\n\n - Make the investment case: size each opportunity in money, set out the trade-offs between revenue, cost and risk for senior leaders, and report what was delivered against the estimate.\n\n - Set the standard for proving value: a controlled test against the current approach, long-running holdouts where they’re worth the cost, and a method Finance co-signs.\n\n - Build compliance into the design with Legal and Risk: decisions we can explain and audit, human review where the stakes are high, and assessments under GDPR and the EU AI Act where they apply.\n\n - Help other data scientists get better, through design reviews, pairing and hiring.\n\n \n\nWe’d love to hear from you if you have:\n\n - Have run several decisioning systems in production, for long enough to see them drift, break and need replacing. The business relied on them, at volume. You’ve led the response when one went wrong, and changed how your team builds because of it. Prototypes, dashboards and models handed over at launch aren’t what we’re hiring for.\n\n - Have strong commercial judgement: you can work out how a business makes its margin and which decisions move it. You’ve found opportunities nobody asked for, made the case in money, delivered against it, and turned down work that wouldn’t pay back.\n\n - Still build: you write production Python and SQL, and senior engineers trust your view on latency, availability and failure modes.\n\n - Have depth in the methods behind automated decisions, such as propensity models, uplift models and optimisation, and a working knowledge of LLM agents and how to evaluate them. You argue for rules when rules are enough.\n\n - Are rigorous about measurement, and used to having Finance test your numbers.\n\n - Influence without authority: leaders in Product, Finance or Risk have changed course because of your work, and other data scientists have grown by working with you.\n\nIt helps if you’ve worked somewhere decisions are measured in money every day, such as payments, lending, insurance or gambling, or if you’ve run real-time decisioning. Neither is a requirement.\n\n \n\nEveryone is welcome at Paddle\n\nAt Paddle, we’re committed to removing invisible barriers, both for our customers and within our own teams. We recognise and celebrate that every Paddler is unique and we welcome every individual perspective. As an inclusive employer, we don’t care if, or where, you studied, what you look like or where you’re from. We’re more interested in your craft, curiosity, passion for learning and what you’ll add to our culture. We encourage you to apply even if you don’t match every part of the job ad, especially if you’re part of an underrepresented group.\n\nPlease let us know if there’s anything we can do to better support you through the application process and in the workplace. We will do everything we can to support any accommodations needed. We’re committed to building a diverse team where everyone feels safe to be their authentic self. Let’s grow together.\n\n \n\nWhy you’ll love working at Paddle\n\nWe’re a diverse, growing group of Paddlers who pride ourselves on our transparent, collaborative and respectful culture.\n\nWe live and breathe our values, which are:\n\n - Paddle Together - “None of us, is as smart as all of us”\n\n - Paddle Simply - “Simple can be harder than complex: you have to get your thinking clean to make it",
+   "salary_text": null,
+   "key": "ashby:paddle:c7c490d4-dfac-4921-bfe5-4e61e6ad8387",
+   "is_new": false,
+   "first_seen": "2026-12-24"
   }
  ]
 }
