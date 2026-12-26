@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T12:34:08Z",
+ "generated_at": "2026-12-26T11:55:22Z",
  "counts": {
-  "matches": 39,
+  "matches": 40,
   "new": 0,
-  "boards_ok": 25,
-  "boards_failed": 3
+  "boards_ok": 26,
+  "boards_failed": 2
  },
  "live_tokens": [
   {
@@ -123,6 +123,11 @@
    "open_jobs": 869
   },
   {
+   "ats": "lever",
+   "token": "zopa",
+   "open_jobs": 32
+  },
+  {
    "ats": "lever_eu",
    "token": "numan",
    "open_jobs": 11
@@ -205,11 +210,6 @@
    "ats": "ashby",
    "token": "lendable",
    "error": "HTTP 404"
-  },
-  {
-   "ats": "lever",
-   "token": "zopa",
-   "error": "TimeoutError: The read operation timed out"
   }
  ],
  "jobs": [
@@ -580,6 +580,22 @@
    "key": "lever:numan:f0d880ac-10ad-450c-93dc-18498580ebe5",
    "is_new": false,
    "first_seen": "2026-11-09"
+  },
+  {
+   "ats": "lever",
+   "token": "zopa",
+   "id": "b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0",
+   "company": "zopa",
+   "role": "Senior Data Analyst (Fraud & Financial Crime)",
+   "location": "London; hybrid",
+   "url": "https://jobs.lever.co/zopa/b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0",
+   "posted": "2026-11-13",
+   "updated": null,
+   "description": "Our Story\n \nHello there. We’re Zopa.\n \nWe started our journey back in 2005, building the first ever peer-to-peer lending company. Fast forward to 2020 and we launched Zopa Bank. A bank that listens to what our customers don’t like about finance and does the opposite. We’re redefining what it feels like to work in finance. Our vision for a new era of banking puts people front and centre — we’ve built a business that empowers everyone to aim high, every day, to move finance forward. Find out more about our fantastic offerings at Zopa.com! \n \nWe’re incredibly proud of our achievements and none of it would be possible without the amazing team here. It’s not just industry awards we’re winning, we’ve also been named in the top three UK’s Most Loved Workplaces. \n \nIf you embrace unconventional challenges, are unafraid to think differently and are driven to make an outsized impact, you’ll thrive here at Zopa, so join us, and make it count. Want to see us in action? Follow us on Instagram @zopalife\n\n\nWe’re looking for a Senior Data Analyst to join our Fraud & Financial Crime Analytics team at Zopa. \nYou’ll useyour analytical skills and hands-on SQL experienceto help protect our customers and the bank from fraud and financial crime, while making sure genuine customers experience as little friction as possible. Your initial focus will be on card transactions and related events, including card tokens and account takeover. \nThis is a hands-on role where you’ll own the analysis, implementation and ongoing performance of our controls. You’ll work with large datasets, identify emerging risks and use your findings to design and improve the rules and models that help keep our customers safe. \nYou don’t need to have worked in fraud or financial crime before. We’re looking for a strong analyst who enjoys solving complex problems, is curious about how things work and wants to build expertise in this area. \nWhy this role matters \nFraud and financial crime are constantly evolving, and so are the products and services we offer our customers. To grow safely, we need controls that can identify and prevent harm while allowing genuine customers to use their accounts with confidence. \nWe want to build the next generation of fraud and financial crime controls, using modern data, technology and AI to stay ahead of emerging threats and make our detection as effective as it can be. \nYou’ll be embedded in one of our product squads as part of the wider Fraud & Financial Crime Analytics team, working alongside Fraud Risk, Operations, Data Science, Engineering and Product. Together, you’ll help shape, build and continuously improve the controls that protect our customers. \nThis is one of the most impactful analytics roles in the business. In the same day, you could be triaging a new fraud risk, designing the controls to stop it and protecting our customers from harm. \nThis is an opportunity to bring your own ideas, shape how we solve problems and make a visible impact on both our customers and the business. \n\n\nA day in the life\n- \nOwn and improve controls: Analyse, implement, test and optimise rules and other controls that prevent and detect fraud and financial crime. \n\n- \nInvestigate emerging risks: Use data to identify suspicious patterns, understand changing threats and recommend practical ways to respond. \n\n- \nMeasure what matters: Monitor detection, losses, false positives and alert volumes to understand control performance and identify opportunities to improve. \n\n- \nTest and learn: Develop hypotheses and evaluate new approaches, balancing improvements in detection with the impact on genuine customers and Operations. \n\n- \nBuild the next generation of controls: Work with Data Science, Product and Engineering to explore how new data, models, AI and automation can improve our detection and how we work. \n\n- \nSupport change: Help implement and monitor model-led controls, and test and migrate controls as our platforms evolve. \n\n- \nShape your priorities: Work with the squad to identify and prioritise opportunities, influence decisions and share your knowledge with others.\n\nAbout you \n- \nStrong analytical experience and advanced SQL skills, including the ability to work confidently with large, complex datasets. \n\n- \nExperience using Python for analysis, or the ability and willingness to develop those skills. \n\n- \nA track record of owning complex analytical problems from initial question through to a clear recommendation or implemented change. \n\n- \nThe ability to take an open-ended problem, work out where to start and turn it into a clear analytical approach. \n\n- \nExperience using data to assess performance, identify opportunities and make decisions. \n\n- \nAn understanding of basic machine learning concepts and performance metrics, such as precision and recall, or exposure to using them to assess controls. \n\n- \nSound judgement and the ability to balance analytical rigour with the need to make timely decisions. \n\n- \nThe ability to tell a clear story with data and use your insights to influence technical and non-technical stakeholders. \n\n- \nA collaborative approach and confidence working with people across different teams and levels of seniority. \n\n- \nCuriosity about new tools and an interest in using AI and automation to improve how you work and the controls you build. \n\nIt would be great if you also have: \n\n- \nExperience in fraud, financial crime, risk analytics or another controls-focused environment. \n\n- \nExperience analysing card transactions, payments or customer behaviour. \n\n- \nStronger experience working with machine learning models, including evaluating, implementing or monitoring their performance. \n\n- \nExperience using AI tools such as Claude to support analysis, coding or automation. \n\n- \nExposure to decisioning systems, rule-based controls or experimentation. \n\n- \nExperience with data visualisation tools such as Tableau. \n\n- \nExperience in financial services, fintech or another fast-moving, product-led environment.\n\nI",
+   "salary_text": null,
+   "key": "lever:zopa:b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0",
+   "is_new": false,
+   "first_seen": "2026-11-17"
   },
   {
    "ats": "greenhouse",
